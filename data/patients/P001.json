@@ -1,0 +1,15 @@
+{
+  "patient_id": "P001",
+  "age": 52,
+  "gender": "male",
+  "weight": 90.0,
+  "height": 175.0,
+  "diabetes_duration": 7,
+  "smoking_years": 0,
+  "conditions": ["hypertension"],
+  "allergies": [],
+  "cgm_readings": [140, 142, 145, 148, 150, 148, 146, 145, 144, 143,
+                   142, 141, 140, 140, 139, 138, 137, 136, 135, 145],
+  "requested_meal_type": "lunch",
+  "physical_activity_level": "moderately_active"
+}

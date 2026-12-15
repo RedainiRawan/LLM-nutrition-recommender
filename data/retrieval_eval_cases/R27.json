@@ -1,0 +1,43 @@
+{
+  "case_id": "R27",
+  "case_group": "multi_condition",
+  "glucose_trend": "rising",
+  "patient": {
+    "patient_id": "R27",
+    "age": 35,
+    "gender": "female",
+    "weight": 91.0,
+    "height": 165.0,
+    "diabetes_duration": 7,
+    "smoking_years": 0,
+    "conditions": [
+      "pregnancy",
+      "obesity"
+    ],
+    "allergies": [],
+    "cgm_readings": [
+      92,
+      94,
+      96,
+      98,
+      101,
+      104,
+      107,
+      110,
+      113,
+      116,
+      119,
+      122,
+      125,
+      128,
+      131,
+      134,
+      137,
+      140,
+      143,
+      146
+    ],
+    "requested_meal_type": "breakfast",
+    "physical_activity_level": "moderately_active"
+  }
+}

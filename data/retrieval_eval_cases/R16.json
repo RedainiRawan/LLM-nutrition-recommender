@@ -1,0 +1,42 @@
+{
+  "case_id": "R16",
+  "case_group": "cvd",
+  "glucose_trend": "severe_hyperglycemia",
+  "patient": {
+    "patient_id": "R16",
+    "age": 66,
+    "gender": "female",
+    "weight": 71.0,
+    "height": 160.0,
+    "diabetes_duration": 7,
+    "smoking_years": 0,
+    "conditions": [
+      "cardiovascular_disease"
+    ],
+    "allergies": [],
+    "cgm_readings": [
+      188,
+      190,
+      192,
+      194,
+      196,
+      198,
+      200,
+      202,
+      204,
+      206,
+      208,
+      210,
+      212,
+      214,
+      216,
+      218,
+      220,
+      222,
+      224,
+      226
+    ],
+    "requested_meal_type": "snack",
+    "physical_activity_level": "moderately_active"
+  }
+}

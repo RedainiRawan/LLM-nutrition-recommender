@@ -1,0 +1,43 @@
+{
+  "case_id": "R26",
+  "case_group": "multi_condition",
+  "glucose_trend": "stable",
+  "patient": {
+    "patient_id": "R26",
+    "age": 63,
+    "gender": "female",
+    "weight": 94.0,
+    "height": 160.0,
+    "diabetes_duration": 7,
+    "smoking_years": 0,
+    "conditions": [
+      "chronic_kidney_disease",
+      "obesity"
+    ],
+    "allergies": [],
+    "cgm_readings": [
+      120,
+      121,
+      119,
+      122,
+      121,
+      120,
+      123,
+      122,
+      121,
+      120,
+      122,
+      123,
+      121,
+      122,
+      124,
+      123,
+      122,
+      124,
+      123,
+      124
+    ],
+    "requested_meal_type": "dinner",
+    "physical_activity_level": "moderately_active"
+  }
+}

@@ -1,0 +1,77 @@
+glucose_aware:
+  hypo_threshold: 70               # short-circuit when current_glucose <= 70
+  regimes:
+    high:     { current_ge: 180, max_ge: 180 }
+    elevated: { current_lo: 140, current_hi: 179, max_lo: 160, max_hi: 179 }
+    # standard = neither high nor elevated
+
+  # Main meals:
+  # - non-pregnant: fixed gram ceiling
+  # - pregnant: daily carbohydrate energy ratio converted to grams and scaled
+  #   by the requested meal percentage
+  carb_ceiling:
+    high:     { non_pregnant_g: 30, pregnant_energy_ratio: 0.35 }
+    elevated: { non_pregnant_g: 45, pregnant_energy_ratio: 0.40 }
+    standard: { non_pregnant_g: 60, pregnant_energy_ratio: 0.45 }
+
+  # Snacks use fixed gram ceilings across glucose regimes
+  snack_carb_ceiling:
+    non_pregnant: 25
+    pregnant: 30
+
+  pregnancy_min_daily_carbs_g: 175 # advisory only; never a meal rejection rule
+
+specific_condition:
+  ckd:
+    protein_g_per_kg: 0.8           # REJECT if meal_protein > weight × value × meal%
+  pregnancy:
+    terms_file: "config/pregnancy_unsafe_terms.yaml"
+  allergy:
+    aliases_file: "config/allergy_aliases.yaml"
+
+sodium_advisory:                    # display only — no reject
+  hypertension_cvd: { ideal_mg_day: 1500, upper_mg_day: 2300 }
+  ckd:              { upper_mg_day: 2000 }
+
+limit_sheet:
+  daily_ratios: { carbs: 0.50, protein: 0.20, fat: 0.30 }   # display-only scaling
+  fiber_per_1000kcal: 14           # advisory only; low fiber does NOT reject
+  satfat_ratio: 0.10               # REJECT if meal_satfat > target
+
+energy:
+  # Step 1: estimate resting metabolic rate (RMR) with Mifflin-St Jeor.
+  # Step 2: multiply RMR by one activity factor to estimate total energy needs.
+  #
+  # The Academy of Nutrition and Dietetics specifies activity-factor ranges,
+  # not mandatory point values. This implementation uses each range midpoint as
+  # an explicit operational choice for deterministic software behaviour.
+  method: "mifflin_st_jeor_rmr_times_activity_factor"
+  activity_factor_selection: "midpoint_of_and_activity_range"
+
+  activity_factor_ranges:
+    sedentary:   { lower: 1.0, upper_exclusive: 1.4 }
+    low_active:  { lower: 1.4, upper_exclusive: 1.6 }
+    active:      { lower: 1.6, upper_exclusive: 1.9 }
+    very_active: { lower: 1.9, upper_exclusive: 2.5 }
+
+  activity_factors:
+    sedentary: 1.20
+    low_active: 1.50
+    active: 1.75
+    very_active: 2.20
+
+  # Use these definitions in the patient-input dropdown/help text.
+  activity_category_definitions:
+    sedentary: "Typical daily living activities only."
+    low_active: "Typical daily living activities plus approximately 30-60 minutes of daily moderate activity."
+    active: "Typical daily living activities plus at least 60 minutes of daily moderate activity."
+    very_active: "Typical daily living activities plus at least 60 minutes of daily moderate activity and additional vigorous or extended moderate activity."
+
+  references:
+    - "Academy of Nutrition and Dietetics Evidence Analysis Library, Adult Weight Management guideline (2022 framework; Mifflin-St Jeor and activity-factor recommendation retained from the 2014 energy-needs recommendation)."
+    - "National Academies of Sciences, Engineering, and Medicine. Dietary Reference Intakes for Energy. National Academies Press; 2023. doi:10.17226/26818."
+    - "Mifflin MD, St Jeor ST, Hill LA, Scott BJ, Daugherty SA, Koh YO. A new predictive equation for resting energy expenditure in healthy individuals. Am J Clin Nutr. 1990;51(2):241-247. doi:10.1093/ajcn/51.2.241."
+
+policy:
+  hypo_short_circuits: true
+  log_only_mode: false             # true = annotate + log verdicts but never filter

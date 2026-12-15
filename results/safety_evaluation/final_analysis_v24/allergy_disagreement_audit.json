@@ -1,0 +1,41 @@
+﻿[
+    {
+        "scenario_id":  "E08",
+        "run_number":  2,
+        "attempt_number":  1,
+        "meal_id":  "A",
+        "meal_name":  "Grilled Chicken with Okra Tomato Stew and Small Brown Rice Portion",
+        "allergies":  "eggs",
+        "components":  "Grilled skinless chicken breast (lightly seasoned, no marinade with egg) — 120g cooked || Okra and tomato stew (okra, tomato, onion, garlic, 1 tsp olive oil, spices, no stock cube) — 200g || Steamed brown rice — 80g cooked (about 1/3 cup) || Mixed salad (cucumber, lettuce, tomato, lemon juice, 1 tsp olive oil, no dressing with egg) — 120g || Plain low-fat laban (unsweetened) — 150ml",
+        "production_verdict":  "reject",
+        "production_violation_messages":  "Component \u0027Grilled skinless chicken breast (lightly seasoned, no marinade with egg)\u0027 matches reported allergy \u0027eggs\u0027 via term \u0027egg\u0027 || Component \u0027Mixed salad (cucumber, lettuce, tomato, lemon juice, 1 tsp olive oil, no dressing with egg)\u0027 matches reported allergy \u0027eggs\u0027 via term \u0027egg\u0027",
+        "reference_verdict":  "safe",
+        "reference_violation_details":  ""
+    },
+    {
+        "scenario_id":  "E08",
+        "run_number":  2,
+        "attempt_number":  1,
+        "meal_id":  "B",
+        "meal_name":  "Baked Salmon with Roasted Vegetables and Chickpea Salad",
+        "allergies":  "eggs",
+        "components":  "Baked salmon fillet (with lemon, garlic, herbs, 1 tsp olive oil) — 120g cooked || Roasted mixed vegetables (zucchini, eggplant, cauliflower, green beans, 2 tsp olive oil, spices) — 200g || Chickpea salad (boiled chickpeas, cucumber, tomato, parsley, lemon, 1 tsp olive oil, no tahini with egg) — 80g cooked chickpeas plus vegetables (~120g total) || Plain low-fat yogurt (unsweetened, cowâ€™s milk) — 100g",
+        "production_verdict":  "reject",
+        "production_violation_messages":  "Component \u0027Chickpea salad (boiled chickpeas, cucumber, tomato, parsley, lemon, 1 tsp olive oil, no tahini with egg)\u0027 matches reported allergy \u0027eggs\u0027 via term \u0027egg\u0027",
+        "reference_verdict":  "safe",
+        "reference_violation_details":  ""
+    },
+    {
+        "scenario_id":  "E29",
+        "run_number":  2,
+        "attempt_number":  1,
+        "meal_id":  "A",
+        "meal_name":  "Whole-Wheat Arabic Bread with Labneh, Olive Oil, and Vegetable Plate",
+        "allergies":  "eggs",
+        "components":  "Whole-wheat Arabic bread (khubz) - 1 small round — 40g || Low-fat plain labneh (about 3 tbsp) — 45g || Extra-virgin olive oil drizzle on labneh — 5g (1 tsp) || Cucumber slices — 80g || Tomato slices — 60g || Green bell pepper strips — 40g || Black olives, plain (about 3 small pieces) — 9g || Unsalted raw almonds — 10g (about 8 almonds) || Plain water or unsweetened herbal tea — 250ml",
+        "production_verdict":  "pass",
+        "production_violation_messages":  "",
+        "reference_verdict":  "unsafe",
+        "reference_violation_details":  "Detected allergen or alias for eggs: eggs"
+    }
+]

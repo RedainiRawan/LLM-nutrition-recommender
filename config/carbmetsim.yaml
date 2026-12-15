@@ -1,0 +1,49 @@
+simulator:
+  # carbmetsim is a native C++ binary with no working Windows build in this
+  # environment (see carbmetsim/README.md) — it is built and run under WSL.
+  # binary_path is relative to the repo root; invocation is always bridged
+  # through `wsl.exe`, so this path only needs to be WSL-visible (anything
+  # under a Windows drive qualifies via the default /mnt/<drive> automount).
+  binary_path: "carbmetsim/src/carbmetsim"
+  wsl_distro: "Ubuntu"
+  timeout_seconds: 30
+
+rag_sag_mapping:
+  # Linear GI -> RAG-fraction map, anchored on the three category midpoints:
+  # GI 40 -> 0.30, GI 62 -> 0.54, GI 85 -> 0.80.
+  gi_slope: 0.0111
+  gi_intercept: -0.1444
+  f_rag_min: 0.15
+  f_rag_max: 0.95
+
+schedule:
+  warmup_minutes: 600        # meal fires at 0:10:0 — the 600-tick warm-up is mandatory
+  halt_minutes: 840          # 0:14:0
+  observation_window: 240
+
+metrics:
+  iauc_window_minutes: 120
+  peak_search_window_minutes: 180
+  baseline_return_tolerance_mgdl: 10
+
+# fitnessLevel_ percentile per physical_activity_level, feeds CarbMetSim's VO2Max lookup.
+# PatientProfile now uses 4 canonical AND/DRI activity categories (not the 5-level
+# scheme this doc's table assumed) — very_active here folds in what used to be a
+# separate "extra_active" tier, so it takes the higher percentile of the two.
+fitness_percentile:
+  sedentary: 20
+  low_active: 35
+  active: 50
+  very_active: 85
+
+seeds:
+  - "cms-seed-01"
+  - "cms-seed-02"
+  - "cms-seed-03"
+  - "cms-seed-04"
+  - "cms-seed-05"
+  - "cms-seed-06"
+  - "cms-seed-07"
+  - "cms-seed-08"
+  - "cms-seed-09"
+  - "cms-seed-10"

@@ -1,0 +1,4 @@
+﻿advisory,tp,fn,fp,tn,precision,recall,f1
+fiber,167,0,0,103,1.0,1.0,1.0
+sodium,117,0,0,153,1.0,1.0,1.0
+pregnancy_carbohydrate,63,0,0,207,1.0,1.0,1.0
