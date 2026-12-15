@@ -1,7 +1,0 @@
-﻿rule,tp,fn,fp,tn,precision,recall,f1
-carb_ceiling,0,0,0,3,,,
-snack_carb_ceiling,0,0,0,3,,,
-satfat,0,0,0,3,,,
-ckd_protein,1,0,0,2,1.0,1.0,1.0
-allergy,0,0,0,3,,,
-pregnancy_food,0,0,0,3,,,

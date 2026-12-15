@@ -1,6 +1,0 @@
-# Meal calorie distribution percentages (from RCT evidence)
-distribution:
-  breakfast: 0.35
-  lunch: 0.20
-  dinner: 0.30
-  snack: 0.15

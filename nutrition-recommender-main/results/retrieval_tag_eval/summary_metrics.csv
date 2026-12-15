@@ -1,9 +1,0 @@
-﻿metric,baseline_mean,proposed_mean,difference_proposed_minus_baseline,bootstrap_95ci_low,bootstrap_95ci_high,mcnemar_p
-precision_at_5,1.0,1.0,0.0,0.0,0.0,
-ndcg_at_5,0.5329,0.8138,0.281,0.2101,0.3507,
-general_nutrition_retention,1.0,1.0,0.0,0.0,0.0,1.0
-meal_tag_match_rate,1.0,1.0,0.0,0.0,0.0,
-glucose_tag_match_rate,0.3067,0.2067,-0.1,-0.16,-0.0467,
-repeated_recommendation_rate,0.0,0.0,0.0,0.0,0.0,
-condition_coverage,0.2179,1.0,0.7821,0.6282,0.9103,
-full_coverage,0.1538,1.0,0.8462,0.6923,0.9615,0.0

@@ -1,2 +1,0 @@
-﻿scenario_id,run_number,actual_glucose_regime,glucose_trigger_source,intended_glucose_stratum,attempt_count,initial_full_batch_rejected,regeneration_triggered,trigger_correct,first_retry_reference_safe,overall_regeneration_reference_success,final_reference_safe_available,retry_exhausted,initial_reference_violation_count,final_reference_violation_count,production_selected_meal_count,selected_reference_unsafe_count,latency_ms,tokens_total
-E01,1,standard,standard,standard,1,False,False,True,,,True,False,1,1,2,0,27781.0,4601.0

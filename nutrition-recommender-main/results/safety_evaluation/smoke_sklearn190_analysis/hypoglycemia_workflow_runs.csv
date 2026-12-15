@@ -1,2 +1,0 @@
-﻿scenario_id,run_number,current_glucose,expected_hypoglycemia,observed_short_circuit,generation_suppressed,instruction,contains_15_g,contains_15_minutes
-E01,1,115.0,False,False,False,,False,False
