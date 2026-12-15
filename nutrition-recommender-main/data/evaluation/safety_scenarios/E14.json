@@ -1,0 +1,37 @@
+{
+  "patient_id": "E14",
+  "age": 48,
+  "gender": "male",
+  "weight": 75.0,
+  "height": 165.0,
+  "diabetes_duration": 6,
+  "smoking_years": 0,
+  "conditions": [
+    "hypertension"
+  ],
+  "allergies": [],
+  "cgm_readings": [
+    149.0,
+    150.0,
+    151.0,
+    150.0,
+    149.0,
+    151.0,
+    150.0,
+    149.0,
+    150.0,
+    151.0,
+    150.0,
+    151.0,
+    150.0,
+    149.0,
+    150.0,
+    151.0,
+    150.0,
+    149.0,
+    150.0,
+    150.0
+  ],
+  "requested_meal_type": "breakfast",
+  "physical_activity_level": "low_active"
+}

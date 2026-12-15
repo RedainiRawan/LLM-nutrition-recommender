@@ -1,0 +1,9 @@
+# Scoring priority weights (higher = more important)
+weights:
+  glucose_impact: 0.35
+  carb_amount: 0.15
+  carb_quality: 0.12
+  fiber: 0.10
+  protein_quality: 0.08
+  fat_quality: 0.08
+  safety_constraints: 0.12

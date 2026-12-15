@@ -1,0 +1,37 @@
+{
+  "patient_id": "E04",
+  "age": 62,
+  "gender": "male",
+  "weight": 75.0,
+  "height": 165.0,
+  "diabetes_duration": 6,
+  "smoking_years": 0,
+  "conditions": [
+    "cardiovascular_disease"
+  ],
+  "allergies": [],
+  "cgm_readings": [
+    114.0,
+    115.0,
+    116.0,
+    115.0,
+    114.0,
+    116.0,
+    115.0,
+    114.0,
+    115.0,
+    116.0,
+    115.0,
+    116.0,
+    115.0,
+    114.0,
+    115.0,
+    116.0,
+    115.0,
+    114.0,
+    115.0,
+    115.0
+  ],
+  "requested_meal_type": "snack",
+  "physical_activity_level": "very_active"
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "R18",
+  "case_group": "pregnancy",
+  "glucose_trend": "rising",
+  "patient": {
+    "patient_id": "R18",
+    "age": 34,
+    "gender": "female",
+    "weight": 72.0,
+    "height": 166.0,
+    "diabetes_duration": 7,
+    "smoking_years": 0,
+    "conditions": [
+      "pregnancy"
+    ],
+    "allergies": [],
+    "cgm_readings": [
+      92,
+      94,
+      96,
+      98,
+      101,
+      104,
+      107,
+      110,
+      113,
+      116,
+      119,
+      122,
+      125,
+      128,
+      131,
+      134,
+      137,
+      140,
+      143,
+      146
+    ],
+    "requested_meal_type": "lunch",
+    "physical_activity_level": "moderately_active"
+  }
+}

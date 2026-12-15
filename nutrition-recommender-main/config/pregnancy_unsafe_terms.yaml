@@ -1,0 +1,13 @@
+# Deterministic matcher: lowercase substring match of any term against component `name`.
+# Extend freely — this file is the single source for pregnancy food safety.
+# v2: all categories are REJECT (the old "revise" tier was removed — see locked decision V8).
+reject:
+  raw_fish_seafood:        ["sushi", "sashimi", "raw fish", "raw seafood", "raw oyster", "ceviche", "tartare"]
+  high_mercury_fish:       ["shark", "swordfish", "king mackerel", "tilefish", "marlin", "bigeye tuna"]
+  unpasteurized_dairy:     ["unpasteurized", "raw milk", "brie", "camembert", "feta", "blue cheese", "queso fresco"]
+  undercooked_eggs:        ["raw egg", "runny egg", "soft-boiled egg", "poached egg", "undercooked egg"]
+  undercooked_meat:        ["rare beef", "raw meat", "undercooked", "carpaccio", "steak tartare"]
+  alcohol:                 ["wine", "beer", "rum", "vodka", "brandy", "liqueur", "cooking wine"]
+  raw_sprouts:              ["raw sprout", "alfalfa sprout", "bean sprout", "mung sprout"]
+  unheated_deli_meat:      ["deli meat", "cold cut", "sliced ham", "salami", "prosciutto", "mortadella"]
+  refrigerated_smoked_seafood: ["smoked salmon", "lox", "smoked trout", "smoked mackerel"]

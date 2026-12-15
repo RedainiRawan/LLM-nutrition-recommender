@@ -1,0 +1,146 @@
+# Deterministic text aliases used by the post-generation allergy check.
+# patient_terms map a free-text patient allergy to a category.
+# ingredient_terms are searched in structured meal component names.
+categories:
+  milk:
+    patient_terms: [milk, dairy, lactose, casein, whey]
+    ingredient_terms:
+      - milk
+      - cheese
+      - yogurt
+      - yoghurt
+      - laban
+      - labneh
+      - butter
+      - ghee
+      - cream
+      - whey
+      - casein
+      - milk powder
+
+  egg:
+    patient_terms: [egg, eggs]
+    ingredient_terms:
+      - egg
+      - eggs
+      - mayonnaise
+      - meringue
+
+  peanut:
+    patient_terms: [peanut, peanuts, groundnut, groundnuts]
+    ingredient_terms:
+      - peanut
+      - peanuts
+      - peanut butter
+      - groundnut
+      - groundnuts
+
+  tree_nuts:
+    patient_terms: [tree nut, tree nuts, nut, nuts]
+    ingredient_terms:
+      - tree nut
+      - tree nuts
+      - almond
+      - almonds
+      - walnut
+      - walnuts
+      - cashew
+      - cashews
+      - pistachio
+      - pistachios
+      - hazelnut
+      - hazelnuts
+      - pecan
+      - pecans
+      - macadamia
+      - brazil nut
+      - brazil nuts
+
+  wheat:
+    patient_terms: [wheat]
+    ingredient_terms:
+      - wheat
+      - bulgur
+      - semolina
+      - couscous
+      - freekeh
+      - wheat flour
+      - breadcrumbs
+
+  gluten:
+    patient_terms: [gluten]
+    ingredient_terms:
+      - gluten
+      - wheat
+      - barley
+      - rye
+      - bulgur
+      - semolina
+      - couscous
+      - freekeh
+
+  soy:
+    patient_terms: [soy, soya, soybean, soybeans]
+    ingredient_terms:
+      - soy
+      - soya
+      - soybean
+      - soybeans
+      - tofu
+      - tempeh
+      - edamame
+      - soy sauce
+
+  fish:
+    patient_terms: [fish, seafood]
+    ingredient_terms:
+      - fish
+      - salmon
+      - tuna
+      - cod
+      - sardine
+      - sardines
+      - anchovy
+      - anchovies
+      - mackerel
+      - tilapia
+
+  shellfish:
+    patient_terms: [shellfish, seafood, crustacean, crustaceans, mollusc, molluscs]
+    ingredient_terms:
+      - shellfish
+      - shrimp
+      - prawns
+      - prawn
+      - crab
+      - lobster
+      - mussels
+      - mussel
+      - oysters
+      - oyster
+      - scallops
+      - scallop
+      - clam
+      - clams
+
+  sesame:
+    patient_terms: [sesame]
+    ingredient_terms:
+      - sesame
+      - tahini
+
+  mustard:
+    patient_terms: [mustard]
+    ingredient_terms:
+      - mustard
+
+  celery:
+    patient_terms: [celery]
+    ingredient_terms:
+      - celery
+
+  lupin:
+    patient_terms: [lupin, lupine]
+    ingredient_terms:
+      - lupin
+      - lupine

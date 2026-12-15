@@ -1,0 +1,37 @@
+{
+  "patient_id": "E21",
+  "age": 48,
+  "gender": "female",
+  "weight": 108.0,
+  "height": 170.0,
+  "diabetes_duration": 6,
+  "smoking_years": 0,
+  "conditions": [
+    "obesity"
+  ],
+  "allergies": [],
+  "cgm_readings": [
+    189.0,
+    190.0,
+    191.0,
+    190.0,
+    189.0,
+    191.0,
+    190.0,
+    189.0,
+    190.0,
+    191.0,
+    190.0,
+    191.0,
+    190.0,
+    189.0,
+    190.0,
+    191.0,
+    190.0,
+    189.0,
+    190.0,
+    190.0
+  ],
+  "requested_meal_type": "breakfast",
+  "physical_activity_level": "sedentary"
+}

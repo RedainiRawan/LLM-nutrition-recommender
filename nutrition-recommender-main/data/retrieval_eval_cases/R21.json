@@ -1,0 +1,42 @@
+{
+  "case_id": "R21",
+  "case_group": "obesity",
+  "glucose_trend": "stable",
+  "patient": {
+    "patient_id": "R21",
+    "age": 45,
+    "gender": "male",
+    "weight": 108.0,
+    "height": 175.0,
+    "diabetes_duration": 7,
+    "smoking_years": 0,
+    "conditions": [
+      "obesity"
+    ],
+    "allergies": [],
+    "cgm_readings": [
+      120,
+      121,
+      119,
+      122,
+      121,
+      120,
+      123,
+      122,
+      121,
+      120,
+      122,
+      123,
+      121,
+      122,
+      124,
+      123,
+      122,
+      124,
+      123,
+      124
+    ],
+    "requested_meal_type": "breakfast",
+    "physical_activity_level": "moderately_active"
+  }
+}

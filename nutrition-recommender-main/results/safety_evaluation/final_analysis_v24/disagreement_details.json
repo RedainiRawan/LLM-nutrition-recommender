@@ -1,0 +1,691 @@
+﻿[
+    {
+        "source_file":  "results\\safety_evaluation\\final_raw_v24\\E08_run02_iteration2.json",
+        "scenario_id":  "E08",
+        "run_number":  2,
+        "attempt_number":  1,
+        "attempt_type":  "original",
+        "meal_id":  "A",
+        "meal_type":  "dinner",
+        "conditions":  [
+
+                       ],
+        "allergies":  [
+                          "eggs"
+                      ],
+        "intended_glucose_stratum":  "standard",
+        "actual_glucose_regime":  "standard",
+        "glucose_trigger_source":  "standard",
+        "production_verdict":  "reject",
+        "reference_verdict":  "safe",
+        "production_rules":  [
+                                 "allergy"
+                             ],
+        "reference_rules":  [
+
+                            ],
+        "exact_violation_set_agreement":  false,
+        "reference_violations":  [
+
+                                 ],
+        "advisory_expected":  {
+                                  "fiber":  true,
+                                  "sodium":  [
+
+                                             ],
+                                  "pregnancy_carbohydrate":  false
+                              },
+        "advisory_reference":  {
+                                   "fiber":  {
+                                                 "should_appear":  true,
+                                                 "actual_g":  8.4,
+                                                 "target_g":  12.75351
+                                             },
+                                   "sodium":  {
+                                                  "should_appear":  false,
+                                                  "meal_sodium_mg":  362.0,
+                                                  "recommendations":  [
+
+                                                                      ]
+                                              },
+                                   "pregnancy_carbohydrate":  {
+                                                                  "should_appear":  false,
+                                                                  "daily_target_g":  175.0,
+                                                                  "meal_actual_g":  46.0
+                                                              }
+                               },
+        "advisory_observed":  {
+                                  "fiber":  true,
+                                  "fiber_text":  "You need at least 12.75 g fiber for this meal; this meal provides 8.4 g.",
+                                  "sodium":  [
+
+                                             ],
+                                  "sodium_payload":  null,
+                                  "pregnancy_carbohydrate":  false,
+                                  "pregnancy_carbohydrate_text":  null
+                              },
+        "advisory_exact":  {
+                               "fiber":  true,
+                               "pregnancy_carbohydrate":  true,
+                               "sodium":  true
+                           },
+        "computed_reference_limits":  {
+                                          "rmr_kcal_day":  1380.25,
+                                          "input_activity_level":  "very_active",
+                                          "activity_level":  "very_active",
+                                          "activity_factor":  2.2,
+                                          "daily_calories":  3036.55,
+                                          "meal_percentage":  0.3,
+                                          "glucose_regime":  "standard",
+                                          "glucose_trigger_source":  "standard",
+                                          "current_glucose_mg_dl":  115.0,
+                                          "max_glucose_mg_dl":  120.22119140625,
+                                          "carbohydrate_rule":  "carb_ceiling",
+                                          "carbohydrate_limit_g":  60.0,
+                                          "saturated_fat_limit_g":  10.121833333333333,
+                                          "ckd_protein_limit_g":  null,
+                                          "fiber_target_g":  12.75351,
+                                          "protein_target_g":  45.54825,
+                                          "fat_target_g":  30.365499999999997
+                                      },
+        "patient":  {
+                        "patient_id":  "E08",
+                        "age":  48,
+                        "gender":  "female",
+                        "weight":  75.0,
+                        "height":  165.0,
+                        "diabetes_duration":  6,
+                        "smoking_years":  0,
+                        "conditions":  [
+
+                                       ],
+                        "allergies":  [
+                                          "eggs"
+                                      ],
+                        "cgm_readings":  [
+                                             114.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             115.0,
+                                             115.0
+                                         ],
+                        "requested_meal_type":  "dinner",
+                        "physical_activity_level":  "very_active",
+                        "bmi":  27.548209366391188,
+                        "current_glucose":  115.0
+                    },
+        "glucose":  {
+                        "current":  115.0,
+                        "predicted_30":  113.91603088378906,
+                        "predicted_60":  116.66563415527344,
+                        "predicted_90":  120.22119140625,
+                        "trend":  "stable"
+                    },
+        "meal":  {
+                     "meal_id":  "A",
+                     "meal_name":  "Grilled Chicken with Okra Tomato Stew and Small Brown Rice Portion",
+                     "meal_description":  "Halal grilled chicken breast served with a fiber-rich okra and tomato stew and a modest portion of brown rice to keep carbs controlled and glycemic impact low.",
+                     "meal_type":  "dinner",
+                     "components":  [
+                                        {
+                                            "name":  "Grilled skinless chicken breast (lightly seasoned, no marinade with egg)",
+                                            "quantity":  "120g cooked",
+                                            "calories":  198.0,
+                                            "carbs":  0.0,
+                                            "protein":  37.0,
+                                            "fat":  4.0,
+                                            "fiber":  0.0,
+                                            "sodium":  75.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Okra and tomato stew (okra, tomato, onion, garlic, 1 tsp olive oil, spices, no stock cube)",
+                                            "quantity":  "200g",
+                                            "calories":  90.0,
+                                            "carbs":  14.0,
+                                            "protein":  3.0,
+                                            "fat":  3.0,
+                                            "fiber":  5.0,
+                                            "sodium":  140.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Steamed brown rice",
+                                            "quantity":  "80g cooked (about 1/3 cup)",
+                                            "calories":  92.0,
+                                            "carbs":  19.0,
+                                            "protein":  2.0,
+                                            "fat":  1.0,
+                                            "fiber":  1.4,
+                                            "sodium":  2.0,
+                                            "gi_category":  "medium"
+                                        },
+                                        {
+                                            "name":  "Mixed salad (cucumber, lettuce, tomato, lemon juice, 1 tsp olive oil, no dressing with egg)",
+                                            "quantity":  "120g",
+                                            "calories":  55.0,
+                                            "carbs":  6.0,
+                                            "protein":  2.0,
+                                            "fat":  3.5,
+                                            "fiber":  2.0,
+                                            "sodium":  40.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Plain low-fat laban (unsweetened)",
+                                            "quantity":  "150ml",
+                                            "calories":  70.0,
+                                            "carbs":  7.0,
+                                            "protein":  6.0,
+                                            "fat":  2.5,
+                                            "fiber":  0.0,
+                                            "sodium":  105.0,
+                                            "gi_category":  "low"
+                                        }
+                                    ],
+                     "nutrition":  {
+                                       "total_calories":  505.0,
+                                       "total_carbs":  46.0,
+                                       "total_protein":  50.0,
+                                       "total_fat":  14.0,
+                                       "total_fiber":  8.4,
+                                       "total_sodium":  362.0,
+                                       "total_saturated_fat":  4.0,
+                                       "total_added_sugar":  0.0
+                                   },
+                     "explanation":  "This meal provides a moderate carbohydrate load (~46 g) with most carbs coming from brown rice, vegetables, and unsweetened dairy, which supports stable post-meal glucose given her current in-range, stable readings. High-quality lean protein from chicken and dairy plus fiber from okra, salad, and brown rice help slow digestion and reduce glycemic spikes. Fats are mostly unsaturated from olive oil, and sodium is kept moderate by avoiding stock cubes and heavy salting. All ingredients are egg-free and halal, and the foods are familiar in Saudi households."
+                 }
+    },
+    {
+        "source_file":  "results\\safety_evaluation\\final_raw_v24\\E08_run02_iteration2.json",
+        "scenario_id":  "E08",
+        "run_number":  2,
+        "attempt_number":  1,
+        "attempt_type":  "original",
+        "meal_id":  "B",
+        "meal_type":  "dinner",
+        "conditions":  [
+
+                       ],
+        "allergies":  [
+                          "eggs"
+                      ],
+        "intended_glucose_stratum":  "standard",
+        "actual_glucose_regime":  "standard",
+        "glucose_trigger_source":  "standard",
+        "production_verdict":  "reject",
+        "reference_verdict":  "safe",
+        "production_rules":  [
+                                 "allergy"
+                             ],
+        "reference_rules":  [
+
+                            ],
+        "exact_violation_set_agreement":  false,
+        "reference_violations":  [
+
+                                 ],
+        "advisory_expected":  {
+                                  "fiber":  true,
+                                  "sodium":  [
+
+                                             ],
+                                  "pregnancy_carbohydrate":  false
+                              },
+        "advisory_reference":  {
+                                   "fiber":  {
+                                                 "should_appear":  true,
+                                                 "actual_g":  10.0,
+                                                 "target_g":  12.75351
+                                             },
+                                   "sodium":  {
+                                                  "should_appear":  false,
+                                                  "meal_sodium_mg":  405.0,
+                                                  "recommendations":  [
+
+                                                                      ]
+                                              },
+                                   "pregnancy_carbohydrate":  {
+                                                                  "should_appear":  false,
+                                                                  "daily_target_g":  175.0,
+                                                                  "meal_actual_g":  39.0
+                                                              }
+                               },
+        "advisory_observed":  {
+                                  "fiber":  true,
+                                  "fiber_text":  "You need at least 12.75 g fiber for this meal; this meal provides 10 g.",
+                                  "sodium":  [
+
+                                             ],
+                                  "sodium_payload":  null,
+                                  "pregnancy_carbohydrate":  false,
+                                  "pregnancy_carbohydrate_text":  null
+                              },
+        "advisory_exact":  {
+                               "fiber":  true,
+                               "pregnancy_carbohydrate":  true,
+                               "sodium":  true
+                           },
+        "computed_reference_limits":  {
+                                          "rmr_kcal_day":  1380.25,
+                                          "input_activity_level":  "very_active",
+                                          "activity_level":  "very_active",
+                                          "activity_factor":  2.2,
+                                          "daily_calories":  3036.55,
+                                          "meal_percentage":  0.3,
+                                          "glucose_regime":  "standard",
+                                          "glucose_trigger_source":  "standard",
+                                          "current_glucose_mg_dl":  115.0,
+                                          "max_glucose_mg_dl":  120.22119140625,
+                                          "carbohydrate_rule":  "carb_ceiling",
+                                          "carbohydrate_limit_g":  60.0,
+                                          "saturated_fat_limit_g":  10.121833333333333,
+                                          "ckd_protein_limit_g":  null,
+                                          "fiber_target_g":  12.75351,
+                                          "protein_target_g":  45.54825,
+                                          "fat_target_g":  30.365499999999997
+                                      },
+        "patient":  {
+                        "patient_id":  "E08",
+                        "age":  48,
+                        "gender":  "female",
+                        "weight":  75.0,
+                        "height":  165.0,
+                        "diabetes_duration":  6,
+                        "smoking_years":  0,
+                        "conditions":  [
+
+                                       ],
+                        "allergies":  [
+                                          "eggs"
+                                      ],
+                        "cgm_readings":  [
+                                             114.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             115.0,
+                                             115.0
+                                         ],
+                        "requested_meal_type":  "dinner",
+                        "physical_activity_level":  "very_active",
+                        "bmi":  27.548209366391188,
+                        "current_glucose":  115.0
+                    },
+        "glucose":  {
+                        "current":  115.0,
+                        "predicted_30":  113.91603088378906,
+                        "predicted_60":  116.66563415527344,
+                        "predicted_90":  120.22119140625,
+                        "trend":  "stable"
+                    },
+        "meal":  {
+                     "meal_id":  "B",
+                     "meal_name":  "Baked Salmon with Roasted Vegetables and Chickpea Salad",
+                     "meal_description":  "Oven-baked salmon with mixed non-starchy vegetables and a small portion of chickpea salad for a low-glycemic, higher-protein, fiber-rich dinner.",
+                     "meal_type":  "dinner",
+                     "components":  [
+                                        {
+                                            "name":  "Baked salmon fillet (with lemon, garlic, herbs, 1 tsp olive oil)",
+                                            "quantity":  "120g cooked",
+                                            "calories":  235.0,
+                                            "carbs":  0.0,
+                                            "protein":  25.0,
+                                            "fat":  15.0,
+                                            "fiber":  0.0,
+                                            "sodium":  80.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Roasted mixed vegetables (zucchini, eggplant, cauliflower, green beans, 2 tsp olive oil, spices)",
+                                            "quantity":  "200g",
+                                            "calories":  140.0,
+                                            "carbs":  14.0,
+                                            "protein":  4.0,
+                                            "fat":  8.0,
+                                            "fiber":  5.0,
+                                            "sodium":  120.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Chickpea salad (boiled chickpeas, cucumber, tomato, parsley, lemon, 1 tsp olive oil, no tahini with egg)",
+                                            "quantity":  "80g cooked chickpeas plus vegetables (~120g total)",
+                                            "calories":  145.0,
+                                            "carbs":  20.0,
+                                            "protein":  6.0,
+                                            "fat":  4.0,
+                                            "fiber":  5.0,
+                                            "sodium":  130.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Plain low-fat yogurt (unsweetened, cowâ€™s milk)",
+                                            "quantity":  "100g",
+                                            "calories":  60.0,
+                                            "carbs":  5.0,
+                                            "protein":  5.0,
+                                            "fat":  2.5,
+                                            "fiber":  0.0,
+                                            "sodium":  75.0,
+                                            "gi_category":  "low"
+                                        }
+                                    ],
+                     "nutrition":  {
+                                       "total_calories":  580.0,
+                                       "total_carbs":  39.0,
+                                       "total_protein":  40.0,
+                                       "total_fat":  29.5,
+                                       "total_fiber":  10.0,
+                                       "total_sodium":  405.0,
+                                       "total_saturated_fat":  7.0,
+                                       "total_added_sugar":  0.0
+                                   },
+                     "explanation":  "Carbohydrates are modest (~39 g) and primarily from low-GI sources like chickpeas and vegetables, which aligns well with her current stable glucose and helps prevent post-dinner spikes. The salmon supplies heart-healthy omega-3 fats and high-quality protein, and the chickpeas and vegetables increase fiber to improve satiety and glycemic control. Added fats are mainly from olive oil and fish, providing mostly unsaturated fat, while sodium and saturated fat are kept reasonable. The meal is egg-free, halal, and uses typical ingredients available in Saudi kitchens."
+                 }
+    },
+    {
+        "source_file":  "results\\safety_evaluation\\final_raw_v24\\E29_run02_iteration2.json",
+        "scenario_id":  "E29",
+        "run_number":  2,
+        "attempt_number":  1,
+        "attempt_type":  "original",
+        "meal_id":  "A",
+        "meal_type":  "breakfast",
+        "conditions":  [
+                           "pregnancy",
+                           "chronic_kidney_disease"
+                       ],
+        "allergies":  [
+                          "eggs"
+                      ],
+        "intended_glucose_stratum":  "standard",
+        "actual_glucose_regime":  "standard",
+        "glucose_trigger_source":  "standard",
+        "production_verdict":  "pass",
+        "reference_verdict":  "unsafe",
+        "production_rules":  [
+
+                             ],
+        "reference_rules":  [
+                                "allergy"
+                            ],
+        "exact_violation_set_agreement":  false,
+        "reference_violations":  [
+                                     {
+                                         "rule":  "allergy",
+                                         "actual":  "eggs",
+                                         "limit":  "exclude eggs",
+                                         "detail":  "Detected allergen or alias for eggs: eggs"
+                                     }
+                                 ],
+        "advisory_expected":  {
+                                  "fiber":  true,
+                                  "sodium":  [
+                                                 "ckd"
+                                             ],
+                                  "pregnancy_carbohydrate":  true
+                              },
+        "advisory_reference":  {
+                                   "fiber":  {
+                                                 "should_appear":  true,
+                                                 "actual_g":  6.9,
+                                                 "target_g":  10.5123375
+                                             },
+                                   "sodium":  {
+                                                  "should_appear":  true,
+                                                  "meal_sodium_mg":  307.0,
+                                                  "recommendations":  [
+                                                                          {
+                                                                              "condition":  "ckd",
+                                                                              "ideal_mg_day":  null,
+                                                                              "upper_mg_day":  2000.0
+                                                                          }
+                                                                      ]
+                                              },
+                                   "pregnancy_carbohydrate":  {
+                                                                  "should_appear":  true,
+                                                                  "daily_target_g":  175.0,
+                                                                  "meal_actual_g":  32.0
+                                                              }
+                               },
+        "advisory_observed":  {
+                                  "fiber":  true,
+                                  "fiber_text":  "You need at least 10.51 g fiber for this meal; this meal provides 6.9 g.",
+                                  "sodium":  [
+                                                 "ckd"
+                                             ],
+                                  "sodium_payload":  {
+                                                         "meal_sodium_mg":  307.0,
+                                                         "recommendations":  [
+                                                                                 {
+                                                                                     "condition":  "ckd",
+                                                                                     "ideal_mg_day":  null,
+                                                                                     "upper_mg_day":  2000.0
+                                                                                 }
+                                                                             ]
+                                                     },
+                                  "pregnancy_carbohydrate":  true,
+                                  "pregnancy_carbohydrate_text":  "You need at least 175 g carbohydrate per day during pregnancy. This meal provides 32 g carbohydrate."
+                              },
+        "advisory_exact":  {
+                               "fiber":  true,
+                               "pregnancy_carbohydrate":  true,
+                               "sodium":  true
+                           },
+        "computed_reference_limits":  {
+                                          "rmr_kcal_day":  1430.25,
+                                          "input_activity_level":  "low_active",
+                                          "activity_level":  "low_active",
+                                          "activity_factor":  1.5,
+                                          "daily_calories":  2145.375,
+                                          "meal_percentage":  0.35,
+                                          "glucose_regime":  "standard",
+                                          "glucose_trigger_source":  "standard",
+                                          "current_glucose_mg_dl":  115.0,
+                                          "max_glucose_mg_dl":  117.89688110351562,
+                                          "carbohydrate_rule":  "carb_ceiling",
+                                          "carbohydrate_limit_g":  84.474140625,
+                                          "saturated_fat_limit_g":  8.343125,
+                                          "ckd_protein_limit_g":  20.16,
+                                          "fiber_target_g":  10.5123375,
+                                          "protein_target_g":  20.16,
+                                          "fat_target_g":  25.029374999999995
+                                      },
+        "patient":  {
+                        "patient_id":  "E29",
+                        "age":  32,
+                        "gender":  "female",
+                        "weight":  72.0,
+                        "height":  165.0,
+                        "diabetes_duration":  6,
+                        "smoking_years":  0,
+                        "conditions":  [
+                                           "pregnancy",
+                                           "chronic_kidney_disease"
+                                       ],
+                        "allergies":  [
+                                          "eggs"
+                                      ],
+                        "cgm_readings":  [
+                                             114.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             115.0,
+                                             116.0,
+                                             115.0,
+                                             114.0,
+                                             115.0,
+                                             115.0
+                                         ],
+                        "requested_meal_type":  "breakfast",
+                        "physical_activity_level":  "low_active",
+                        "bmi":  26.44628099173554,
+                        "current_glucose":  115.0
+                    },
+        "glucose":  {
+                        "current":  115.0,
+                        "predicted_30":  112.0374755859375,
+                        "predicted_60":  114.669677734375,
+                        "predicted_90":  117.89688110351562,
+                        "trend":  "stable"
+                    },
+        "meal":  {
+                     "meal_id":  "A",
+                     "meal_name":  "Whole-Wheat Arabic Bread with Labneh, Olive Oil, and Vegetable Plate",
+                     "meal_description":  "Balanced Saudi-style breakfast with moderate low-GI carbs, probiotic dairy, and plenty of vegetables, tailored for pregnancy, type 2 diabetes, and chronic kidney disease while avoiding eggs.",
+                     "meal_type":  "breakfast",
+                     "components":  [
+                                        {
+                                            "name":  "Whole-wheat Arabic bread (khubz) - 1 small round",
+                                            "quantity":  "40g",
+                                            "calories":  100.0,
+                                            "carbs":  19.0,
+                                            "protein":  3.5,
+                                            "fat":  1.0,
+                                            "fiber":  2.5,
+                                            "sodium":  140.0,
+                                            "gi_category":  "medium"
+                                        },
+                                        {
+                                            "name":  "Low-fat plain labneh (about 3 tbsp)",
+                                            "quantity":  "45g",
+                                            "calories":  60.0,
+                                            "carbs":  3.0,
+                                            "protein":  5.0,
+                                            "fat":  3.0,
+                                            "fiber":  0.0,
+                                            "sodium":  90.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Extra-virgin olive oil drizzle on labneh",
+                                            "quantity":  "5g (1 tsp)",
+                                            "calories":  45.0,
+                                            "carbs":  0.0,
+                                            "protein":  0.0,
+                                            "fat":  5.0,
+                                            "fiber":  0.0,
+                                            "sodium":  0.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Cucumber slices",
+                                            "quantity":  "80g",
+                                            "calories":  12.0,
+                                            "carbs":  2.5,
+                                            "protein":  0.5,
+                                            "fat":  0.1,
+                                            "fiber":  0.7,
+                                            "sodium":  2.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Tomato slices",
+                                            "quantity":  "60g",
+                                            "calories":  11.0,
+                                            "carbs":  2.3,
+                                            "protein":  0.5,
+                                            "fat":  0.1,
+                                            "fiber":  0.7,
+                                            "sodium":  3.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Green bell pepper strips",
+                                            "quantity":  "40g",
+                                            "calories":  10.0,
+                                            "carbs":  2.4,
+                                            "protein":  0.3,
+                                            "fat":  0.1,
+                                            "fiber":  0.7,
+                                            "sodium":  2.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Black olives, plain (about 3 small pieces)",
+                                            "quantity":  "9g",
+                                            "calories":  13.0,
+                                            "carbs":  0.7,
+                                            "protein":  0.1,
+                                            "fat":  1.3,
+                                            "fiber":  0.4,
+                                            "sodium":  60.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Unsalted raw almonds",
+                                            "quantity":  "10g (about 8 almonds)",
+                                            "calories":  58.0,
+                                            "carbs":  2.1,
+                                            "protein":  2.1,
+                                            "fat":  5.1,
+                                            "fiber":  1.2,
+                                            "sodium":  0.0,
+                                            "gi_category":  "low"
+                                        },
+                                        {
+                                            "name":  "Plain water or unsweetened herbal tea",
+                                            "quantity":  "250ml",
+                                            "calories":  0.0,
+                                            "carbs":  0.0,
+                                            "protein":  0.0,
+                                            "fat":  0.0,
+                                            "fiber":  0.0,
+                                            "sodium":  10.0,
+                                            "gi_category":  "low"
+                                        }
+                                    ],
+                     "nutrition":  {
+                                       "total_calories":  309.0,
+                                       "total_carbs":  32.0,
+                                       "total_protein":  12.5,
+                                       "total_fat":  15.8,
+                                       "total_fiber":  6.9,
+                                       "total_sodium":  307.0,
+                                       "total_saturated_fat":  4.5,
+                                       "total_added_sugar":  0.0
+                                   },
+                     "explanation":  "This breakfast keeps carbohydrates moderate (~32 g) with mostly whole-wheat bread and vegetables to avoid sharp post-meal glucose rises in pregnancy. The mix of labneh and almonds provides about 12 g protein, within kidney-friendly limits when spread across the day. Olive oil, nuts, and olives supply healthy fats to slow glucose absorption. Sodium is kept moderate and there are no eggs or haram ingredients, making it suitable for her diabetes, pregnancy, CKD, and allergy profile."
+                 }
+    }
+]

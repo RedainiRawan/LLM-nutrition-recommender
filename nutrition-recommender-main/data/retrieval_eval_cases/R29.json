@@ -1,0 +1,44 @@
+{
+  "case_id": "R29",
+  "case_group": "multi_condition",
+  "glucose_trend": "severe_hyperglycemia",
+  "patient": {
+    "patient_id": "R29",
+    "age": 67,
+    "gender": "male",
+    "weight": 103.0,
+    "height": 172.0,
+    "diabetes_duration": 7,
+    "smoking_years": 0,
+    "conditions": [
+      "chronic_kidney_disease",
+      "cardiovascular_disease",
+      "obesity"
+    ],
+    "allergies": [],
+    "cgm_readings": [
+      188,
+      190,
+      192,
+      194,
+      196,
+      198,
+      200,
+      202,
+      204,
+      206,
+      208,
+      210,
+      212,
+      214,
+      216,
+      218,
+      220,
+      222,
+      224,
+      226
+    ],
+    "requested_meal_type": "dinner",
+    "physical_activity_level": "moderately_active"
+  }
+}

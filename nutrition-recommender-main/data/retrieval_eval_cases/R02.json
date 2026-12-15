@@ -1,0 +1,40 @@
+{
+  "case_id": "R02",
+  "case_group": "no_additional_condition",
+  "glucose_trend": "rising",
+  "patient": {
+    "patient_id": "R02",
+    "age": 58,
+    "gender": "female",
+    "weight": 70.0,
+    "height": 162.0,
+    "diabetes_duration": 7,
+    "smoking_years": 0,
+    "conditions": [],
+    "allergies": [],
+    "cgm_readings": [
+      92,
+      94,
+      96,
+      98,
+      101,
+      104,
+      107,
+      110,
+      113,
+      116,
+      119,
+      122,
+      125,
+      128,
+      131,
+      134,
+      137,
+      140,
+      143,
+      146
+    ],
+    "requested_meal_type": "lunch",
+    "physical_activity_level": "moderately_active"
+  }
+}

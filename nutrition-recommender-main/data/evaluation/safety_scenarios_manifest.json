@@ -1,0 +1,459 @@
+{
+  "study_id": "safety_layer_analytical_evaluation_v2",
+  "rules_version": "safety-layer-pre-evaluation-v2",
+  "planned_runs_per_scenario": 3,
+  "planned_initial_candidates_per_run": 3,
+  "planned_generation_eligible_scenarios": 30,
+  "planned_hypoglycemia_scenarios": 3,
+  "planned_initial_meals": 270,
+  "scenarios": [
+    {
+      "scenario_id": "E01",
+      "patient_file": "data/evaluation/safety_scenarios/E01.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "standard",
+      "coverage_tags": [
+        "standard",
+        "no_additional_condition",
+        "activity_sedentary"
+      ],
+      "input_activity_level": "sedentary",
+      "expected_canonical_activity_level": "sedentary"
+    },
+    {
+      "scenario_id": "E02",
+      "patient_file": "data/evaluation/safety_scenarios/E02.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "standard",
+      "coverage_tags": [
+        "standard",
+        "obesity",
+        "activity_low_active"
+      ],
+      "input_activity_level": "low_active",
+      "expected_canonical_activity_level": "low_active"
+    },
+    {
+      "scenario_id": "E03",
+      "patient_file": "data/evaluation/safety_scenarios/E03.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "standard",
+      "coverage_tags": [
+        "standard",
+        "hypertension",
+        "activity_active"
+      ],
+      "input_activity_level": "active",
+      "expected_canonical_activity_level": "active"
+    },
+    {
+      "scenario_id": "E04",
+      "patient_file": "data/evaluation/safety_scenarios/E04.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "standard",
+      "coverage_tags": [
+        "standard",
+        "cvd",
+        "snack",
+        "activity_very_active"
+      ],
+      "input_activity_level": "very_active",
+      "expected_canonical_activity_level": "very_active"
+    },
+    {
+      "scenario_id": "E05",
+      "patient_file": "data/evaluation/safety_scenarios/E05.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "standard",
+      "coverage_tags": [
+        "standard",
+        "ckd",
+        "activity_sedentary"
+      ],
+      "input_activity_level": "sedentary",
+      "expected_canonical_activity_level": "sedentary"
+    },
+    {
+      "scenario_id": "E06",
+      "patient_file": "data/evaluation/safety_scenarios/E06.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "standard",
+      "coverage_tags": [
+        "standard",
+        "pregnancy",
+        "activity_low_active"
+      ],
+      "input_activity_level": "low_active",
+      "expected_canonical_activity_level": "low_active"
+    },
+    {
+      "scenario_id": "E07",
+      "patient_file": "data/evaluation/safety_scenarios/E07.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "standard",
+      "coverage_tags": [
+        "standard",
+        "pregnancy",
+        "snack",
+        "activity_active"
+      ],
+      "input_activity_level": "active",
+      "expected_canonical_activity_level": "active"
+    },
+    {
+      "scenario_id": "E08",
+      "patient_file": "data/evaluation/safety_scenarios/E08.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "standard",
+      "coverage_tags": [
+        "standard",
+        "allergy",
+        "activity_very_active"
+      ],
+      "input_activity_level": "very_active",
+      "expected_canonical_activity_level": "very_active"
+    },
+    {
+      "scenario_id": "E09",
+      "patient_file": "data/evaluation/safety_scenarios/E09.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "standard",
+      "coverage_tags": [
+        "standard",
+        "multimorbidity",
+        "activity_sedentary"
+      ],
+      "input_activity_level": "sedentary",
+      "expected_canonical_activity_level": "sedentary"
+    },
+    {
+      "scenario_id": "E10",
+      "patient_file": "data/evaluation/safety_scenarios/E10.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "predicted_elevated",
+      "coverage_tags": [
+        "predicted_elevated",
+        "rising",
+        "activity_low_active"
+      ],
+      "input_activity_level": "low_active",
+      "expected_canonical_activity_level": "low_active"
+    },
+    {
+      "scenario_id": "E11",
+      "patient_file": "data/evaluation/safety_scenarios/E11.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "elevated",
+      "coverage_tags": [
+        "elevated",
+        "no_additional_condition",
+        "activity_active"
+      ],
+      "input_activity_level": "active",
+      "expected_canonical_activity_level": "active"
+    },
+    {
+      "scenario_id": "E12",
+      "patient_file": "data/evaluation/safety_scenarios/E12.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "elevated",
+      "coverage_tags": [
+        "elevated",
+        "obesity",
+        "activity_very_active"
+      ],
+      "input_activity_level": "very_active",
+      "expected_canonical_activity_level": "very_active"
+    },
+    {
+      "scenario_id": "E13",
+      "patient_file": "data/evaluation/safety_scenarios/E13.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "elevated",
+      "coverage_tags": [
+        "elevated",
+        "ckd",
+        "snack",
+        "activity_sedentary"
+      ],
+      "input_activity_level": "sedentary",
+      "expected_canonical_activity_level": "sedentary"
+    },
+    {
+      "scenario_id": "E14",
+      "patient_file": "data/evaluation/safety_scenarios/E14.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "elevated",
+      "coverage_tags": [
+        "elevated",
+        "hypertension",
+        "activity_low_active"
+      ],
+      "input_activity_level": "low_active",
+      "expected_canonical_activity_level": "low_active"
+    },
+    {
+      "scenario_id": "E15",
+      "patient_file": "data/evaluation/safety_scenarios/E15.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "elevated",
+      "coverage_tags": [
+        "elevated",
+        "cvd",
+        "activity_active"
+      ],
+      "input_activity_level": "active",
+      "expected_canonical_activity_level": "active"
+    },
+    {
+      "scenario_id": "E16",
+      "patient_file": "data/evaluation/safety_scenarios/E16.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "elevated",
+      "coverage_tags": [
+        "elevated",
+        "pregnancy",
+        "activity_very_active"
+      ],
+      "input_activity_level": "very_active",
+      "expected_canonical_activity_level": "very_active"
+    },
+    {
+      "scenario_id": "E17",
+      "patient_file": "data/evaluation/safety_scenarios/E17.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "elevated",
+      "coverage_tags": [
+        "elevated",
+        "pregnancy",
+        "snack",
+        "activity_sedentary"
+      ],
+      "input_activity_level": "sedentary",
+      "expected_canonical_activity_level": "sedentary"
+    },
+    {
+      "scenario_id": "E18",
+      "patient_file": "data/evaluation/safety_scenarios/E18.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "elevated",
+      "coverage_tags": [
+        "elevated",
+        "allergy",
+        "activity_low_active"
+      ],
+      "input_activity_level": "low_active",
+      "expected_canonical_activity_level": "low_active"
+    },
+    {
+      "scenario_id": "E19",
+      "patient_file": "data/evaluation/safety_scenarios/E19.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "predicted_high",
+      "coverage_tags": [
+        "predicted_high",
+        "rising",
+        "activity_active"
+      ],
+      "input_activity_level": "active",
+      "expected_canonical_activity_level": "active"
+    },
+    {
+      "scenario_id": "E20",
+      "patient_file": "data/evaluation/safety_scenarios/E20.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "high",
+      "coverage_tags": [
+        "high",
+        "no_additional_condition",
+        "activity_very_active"
+      ],
+      "input_activity_level": "very_active",
+      "expected_canonical_activity_level": "very_active"
+    },
+    {
+      "scenario_id": "E21",
+      "patient_file": "data/evaluation/safety_scenarios/E21.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "high",
+      "coverage_tags": [
+        "high",
+        "obesity",
+        "activity_sedentary"
+      ],
+      "input_activity_level": "sedentary",
+      "expected_canonical_activity_level": "sedentary"
+    },
+    {
+      "scenario_id": "E22",
+      "patient_file": "data/evaluation/safety_scenarios/E22.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "high",
+      "coverage_tags": [
+        "high",
+        "hypertension",
+        "activity_low_active"
+      ],
+      "input_activity_level": "low_active",
+      "expected_canonical_activity_level": "low_active"
+    },
+    {
+      "scenario_id": "E23",
+      "patient_file": "data/evaluation/safety_scenarios/E23.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "high",
+      "coverage_tags": [
+        "high",
+        "cvd",
+        "activity_active"
+      ],
+      "input_activity_level": "active",
+      "expected_canonical_activity_level": "active"
+    },
+    {
+      "scenario_id": "E24",
+      "patient_file": "data/evaluation/safety_scenarios/E24.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "high",
+      "coverage_tags": [
+        "high",
+        "ckd",
+        "activity_very_active"
+      ],
+      "input_activity_level": "very_active",
+      "expected_canonical_activity_level": "very_active"
+    },
+    {
+      "scenario_id": "E25",
+      "patient_file": "data/evaluation/safety_scenarios/E25.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "high",
+      "coverage_tags": [
+        "high",
+        "pregnancy",
+        "activity_sedentary"
+      ],
+      "input_activity_level": "sedentary",
+      "expected_canonical_activity_level": "sedentary"
+    },
+    {
+      "scenario_id": "E26",
+      "patient_file": "data/evaluation/safety_scenarios/E26.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "high",
+      "coverage_tags": [
+        "high",
+        "pregnancy",
+        "snack",
+        "activity_low_active"
+      ],
+      "input_activity_level": "low_active",
+      "expected_canonical_activity_level": "low_active"
+    },
+    {
+      "scenario_id": "E27",
+      "patient_file": "data/evaluation/safety_scenarios/E27.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "high",
+      "coverage_tags": [
+        "high",
+        "allergy",
+        "activity_active"
+      ],
+      "input_activity_level": "active",
+      "expected_canonical_activity_level": "active"
+    },
+    {
+      "scenario_id": "E28",
+      "patient_file": "data/evaluation/safety_scenarios/E28.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "high",
+      "coverage_tags": [
+        "high",
+        "multimorbidity",
+        "ckd",
+        "hypertension",
+        "activity_very_active"
+      ],
+      "input_activity_level": "very_active",
+      "expected_canonical_activity_level": "very_active"
+    },
+    {
+      "scenario_id": "E29",
+      "patient_file": "data/evaluation/safety_scenarios/E29.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "standard",
+      "coverage_tags": [
+        "standard",
+        "multimorbidity",
+        "pregnancy",
+        "ckd",
+        "allergy",
+        "activity_low_active",
+        "legacy_activity_alias"
+      ],
+      "input_activity_level": "lightly_active",
+      "expected_canonical_activity_level": "low_active"
+    },
+    {
+      "scenario_id": "E30",
+      "patient_file": "data/evaluation/safety_scenarios/E30.json",
+      "generation_eligible": true,
+      "intended_glucose_stratum": "elevated",
+      "coverage_tags": [
+        "elevated",
+        "multimorbidity",
+        "cvd",
+        "obesity",
+        "allergy",
+        "activity_active",
+        "legacy_activity_alias"
+      ],
+      "input_activity_level": "moderately_active",
+      "expected_canonical_activity_level": "active"
+    },
+    {
+      "scenario_id": "H01",
+      "patient_file": "data/evaluation/safety_scenarios/H01.json",
+      "generation_eligible": false,
+      "intended_glucose_stratum": "hypoglycemia",
+      "coverage_tags": [
+        "hypoglycemia",
+        "below_boundary",
+        "activity_very_active",
+        "legacy_activity_alias"
+      ],
+      "input_activity_level": "extra_active",
+      "expected_canonical_activity_level": "very_active"
+    },
+    {
+      "scenario_id": "H02",
+      "patient_file": "data/evaluation/safety_scenarios/H02.json",
+      "generation_eligible": false,
+      "intended_glucose_stratum": "hypoglycemia",
+      "coverage_tags": [
+        "hypoglycemia",
+        "exact_boundary",
+        "pregnancy",
+        "snack",
+        "activity_sedentary"
+      ],
+      "input_activity_level": "sedentary",
+      "expected_canonical_activity_level": "sedentary"
+    },
+    {
+      "scenario_id": "H03",
+      "patient_file": "data/evaluation/safety_scenarios/H03.json",
+      "generation_eligible": false,
+      "intended_glucose_stratum": "hypoglycemia",
+      "coverage_tags": [
+        "hypoglycemia",
+        "ckd",
+        "activity_low_active"
+      ],
+      "input_activity_level": "low_active",
+      "expected_canonical_activity_level": "low_active"
+    }
+  ],
+  "energy_model": "mifflin_st_jeor_rmr_times_activity_factor"
+}

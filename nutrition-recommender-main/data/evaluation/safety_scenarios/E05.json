@@ -1,0 +1,37 @@
+{
+  "patient_id": "E05",
+  "age": 48,
+  "gender": "female",
+  "weight": 72.0,
+  "height": 165.0,
+  "diabetes_duration": 6,
+  "smoking_years": 0,
+  "conditions": [
+    "chronic_kidney_disease"
+  ],
+  "allergies": [],
+  "cgm_readings": [
+    114.0,
+    115.0,
+    116.0,
+    115.0,
+    114.0,
+    116.0,
+    115.0,
+    114.0,
+    115.0,
+    116.0,
+    115.0,
+    116.0,
+    115.0,
+    114.0,
+    115.0,
+    116.0,
+    115.0,
+    114.0,
+    115.0,
+    115.0
+  ],
+  "requested_meal_type": "breakfast",
+  "physical_activity_level": "sedentary"
+}

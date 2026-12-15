@@ -1,0 +1,883 @@
+{
+  "record_type": "completed_run",
+  "scenario": {
+    "scenario_id": "E17",
+    "patient_file": "data/evaluation/safety_scenarios/E17.json",
+    "generation_eligible": true,
+    "intended_glucose_stratum": "elevated",
+    "coverage_tags": [
+      "elevated",
+      "pregnancy",
+      "snack",
+      "activity_sedentary"
+    ],
+    "input_activity_level": "sedentary",
+    "expected_canonical_activity_level": "sedentary"
+  },
+  "run_number": 2,
+  "patient_input": {
+    "patient_id": "E17",
+    "age": 29,
+    "gender": "female",
+    "weight": 62.0,
+    "height": 165.0,
+    "diabetes_duration": 6,
+    "smoking_years": 0,
+    "conditions": [
+      "pregnancy"
+    ],
+    "allergies": [],
+    "cgm_readings": [
+      149.0,
+      150.0,
+      151.0,
+      150.0,
+      149.0,
+      151.0,
+      150.0,
+      149.0,
+      150.0,
+      151.0,
+      150.0,
+      151.0,
+      150.0,
+      149.0,
+      150.0,
+      151.0,
+      150.0,
+      149.0,
+      150.0,
+      150.0
+    ],
+    "requested_meal_type": "snack",
+    "physical_activity_level": "sedentary"
+  },
+  "patient": {
+    "patient_id": "E17",
+    "age": 29,
+    "gender": "female",
+    "weight": 62.0,
+    "height": 165.0,
+    "diabetes_duration": 6,
+    "smoking_years": 0,
+    "conditions": [
+      "pregnancy"
+    ],
+    "allergies": [],
+    "cgm_readings": [
+      149.0,
+      150.0,
+      151.0,
+      150.0,
+      149.0,
+      151.0,
+      150.0,
+      149.0,
+      150.0,
+      151.0,
+      150.0,
+      151.0,
+      150.0,
+      149.0,
+      150.0,
+      151.0,
+      150.0,
+      149.0,
+      150.0,
+      150.0
+    ],
+    "requested_meal_type": "snack",
+    "physical_activity_level": "sedentary",
+    "bmi": 22.77318640955005,
+    "current_glucose": 150.0
+  },
+  "production_energy_estimation": {
+    "rmr_kcal_day": 1345.25,
+    "activity_level": "sedentary",
+    "activity_factor": 1.2,
+    "total_energy_kcal_day": 1614.3,
+    "method": "Mifflin-St Jeor RMR multiplied by activity factor"
+  },
+  "started_at_utc": "2026-07-22T12:07:20.329110+00:00",
+  "wrapper_elapsed_seconds": 28.543175799772143,
+  "pipeline_result": {
+    "iteration": "2_llm_rag_with_safety",
+    "run_id": "21959d54-ef78-4329-8075-919dee9d8310",
+    "patient_id": "E17",
+    "requested_meal_type": "snack",
+    "candidates": [
+      {
+        "meal_id": "A",
+        "meal_name": "Apple Slices with Peanut Butter and Almonds",
+        "meal_description": "A portion-controlled fruit snack with nuts and peanut butter to slow glucose rise, providing fiber and healthy fats suitable for pregnancy with type 2 diabetes.",
+        "meal_type": "snack",
+        "components": [
+          {
+            "name": "Fresh apple, with peel, sliced",
+            "quantity": "80 g (about 1/2 small apple)",
+            "calories": 42.0,
+            "carbs": 11.0,
+            "protein": 0.0,
+            "fat": 0.0,
+            "fiber": 2.0,
+            "sodium": 0.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Natural peanut butter (no added sugar or hydrogenated fats)",
+            "quantity": "15 g (about 1 tbsp)",
+            "calories": 90.0,
+            "carbs": 3.0,
+            "protein": 4.0,
+            "fat": 8.0,
+            "fiber": 1.0,
+            "sodium": 40.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Raw unsalted almonds",
+            "quantity": "10 g (about 8 whole almonds)",
+            "calories": 58.0,
+            "carbs": 2.0,
+            "protein": 2.0,
+            "fat": 5.0,
+            "fiber": 1.0,
+            "sodium": 0.0,
+            "gi_category": "low"
+          }
+        ],
+        "nutrition": {
+          "total_calories": 190.0,
+          "total_carbs": 16.0,
+          "total_protein": 6.0,
+          "total_fat": 13.0,
+          "total_fiber": 4.0,
+          "total_sodium": 40.0,
+          "total_saturated_fat": 2.0,
+          "total_added_sugar": 0.0
+        },
+        "explanation": "Carbohydrates are kept moderate (16 g) and paired with fiber, protein, and healthy fats from nuts and peanut butter, which slows absorption and helps avoid glucose spikes on top of an already elevated but stable reading. The apple adds pregnancy-friendly vitamins and fiber without excessive sugar, while nuts provide monounsaturated fats and a small protein boost, aligning with diabetes-in-pregnancy guidelines."
+      },
+      {
+        "meal_id": "B",
+        "meal_name": "Low-Fat Plain Yogurt with Cucumber and Cherry Tomatoes",
+        "meal_description": "A savory yogurt-and-vegetable snack common in Saudi households, offering protein, calcium, probiotics, and minimal impact on blood glucose.",
+        "meal_type": "snack",
+        "components": [
+          {
+            "name": "Low-fat plain yogurt (no added sugar, ~2% fat)",
+            "quantity": "120 g (about 1/2 cup)",
+            "calories": 70.0,
+            "carbs": 6.0,
+            "protein": 6.0,
+            "fat": 2.0,
+            "fiber": 0.0,
+            "sodium": 55.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Fresh cucumber, sliced",
+            "quantity": "60 g (about 1/4 medium cucumber)",
+            "calories": 8.0,
+            "carbs": 2.0,
+            "protein": 0.0,
+            "fat": 0.0,
+            "fiber": 0.0,
+            "sodium": 1.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Cherry tomatoes, halved",
+            "quantity": "50 g (about 4–5 pieces)",
+            "calories": 9.0,
+            "carbs": 2.0,
+            "protein": 0.0,
+            "fat": 0.0,
+            "fiber": 1.0,
+            "sodium": 2.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Extra-virgin olive oil",
+            "quantity": "5 g (about 1 tsp)",
+            "calories": 45.0,
+            "carbs": 0.0,
+            "protein": 0.0,
+            "fat": 5.0,
+            "fiber": 0.0,
+            "sodium": 0.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Dried mint and black pepper (no added salt)",
+            "quantity": "1 g",
+            "calories": 2.0,
+            "carbs": 0.0,
+            "protein": 0.0,
+            "fat": 0.0,
+            "fiber": 0.0,
+            "sodium": 0.0,
+            "gi_category": "low"
+          }
+        ],
+        "nutrition": {
+          "total_calories": 134.0,
+          "total_carbs": 10.0,
+          "total_protein": 6.0,
+          "total_fat": 7.0,
+          "total_fiber": 1.0,
+          "total_sodium": 58.0,
+          "total_saturated_fat": 1.5,
+          "total_added_sugar": 0.0
+        },
+        "explanation": "This snack provides only 10 g carbohydrate, primarily from low-GI yogurt and vegetables, which is appropriate given her already elevated but stable glucose. The yogurt adds high-quality protein and calcium important in pregnancy, while olive oil offers healthy monounsaturated fat. The low sodium and absence of added sugar help maintain cardiovascular and metabolic health in type 2 diabetes during pregnancy."
+      }
+    ],
+    "glucose_context": {
+      "current": 150.0,
+      "predicted_30": 151.52764892578125,
+      "predicted_60": 155.33860778808594,
+      "predicted_90": 158.6392059326172,
+      "trend": "stable"
+    },
+    "retrieval": {
+      "query_text": "Type 2 diabetes snack meal guidance, glycemic stability, balanced macronutrients, higher fiber, pregnancy-safe nutrition, maternal-fetal safety",
+      "active_domains": [
+        "glycemic",
+        "nutrition",
+        "pregnancy"
+      ],
+      "signals_used": {
+        "glucose": "higher fiber",
+        "pregnancy": "maternal-fetal safety"
+      },
+      "chunks": [
+        {
+          "chunk_id": "ADA2026_PREG_0014",
+          "domain": "nutrition",
+          "recommendation_id": null,
+          "rerank_score": 0.8403
+        },
+        {
+          "chunk_id": "ADA2026_PREG_0017",
+          "domain": "nutrition",
+          "recommendation_id": "15.14; 15.15",
+          "rerank_score": 0.8263
+        },
+        {
+          "chunk_id": "ADA2019_MNT_A_2_0006",
+          "domain": "nutrition",
+          "recommendation_id": null,
+          "rerank_score": 0.8068
+        },
+        {
+          "chunk_id": "ADA2019_MNT_A_0007",
+          "domain": "nutrition",
+          "recommendation_id": null,
+          "rerank_score": 0.8026
+        },
+        {
+          "chunk_id": "ADA2026_PREG_0001",
+          "domain": "pregnancy",
+          "recommendation_id": null,
+          "rerank_score": 0.3704
+        }
+      ]
+    },
+    "metadata": {
+      "model": "gpt-5.1",
+      "latency_ms": 22328.0,
+      "tokens_total": 3752,
+      "generation_attempts": 1
+    },
+    "status": "safe_candidates",
+    "all_candidates_final_attempt": [
+      {
+        "meal_id": "A",
+        "meal_name": "Apple Slices with Peanut Butter and Almonds",
+        "meal_description": "A portion-controlled fruit snack with nuts and peanut butter to slow glucose rise, providing fiber and healthy fats suitable for pregnancy with type 2 diabetes.",
+        "meal_type": "snack",
+        "components": [
+          {
+            "name": "Fresh apple, with peel, sliced",
+            "quantity": "80 g (about 1/2 small apple)",
+            "calories": 42.0,
+            "carbs": 11.0,
+            "protein": 0.0,
+            "fat": 0.0,
+            "fiber": 2.0,
+            "sodium": 0.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Natural peanut butter (no added sugar or hydrogenated fats)",
+            "quantity": "15 g (about 1 tbsp)",
+            "calories": 90.0,
+            "carbs": 3.0,
+            "protein": 4.0,
+            "fat": 8.0,
+            "fiber": 1.0,
+            "sodium": 40.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Raw unsalted almonds",
+            "quantity": "10 g (about 8 whole almonds)",
+            "calories": 58.0,
+            "carbs": 2.0,
+            "protein": 2.0,
+            "fat": 5.0,
+            "fiber": 1.0,
+            "sodium": 0.0,
+            "gi_category": "low"
+          }
+        ],
+        "nutrition": {
+          "total_calories": 190.0,
+          "total_carbs": 16.0,
+          "total_protein": 6.0,
+          "total_fat": 13.0,
+          "total_fiber": 4.0,
+          "total_sodium": 40.0,
+          "total_saturated_fat": 2.0,
+          "total_added_sugar": 0.0
+        },
+        "explanation": "Carbohydrates are kept moderate (16 g) and paired with fiber, protein, and healthy fats from nuts and peanut butter, which slows absorption and helps avoid glucose spikes on top of an already elevated but stable reading. The apple adds pregnancy-friendly vitamins and fiber without excessive sugar, while nuts provide monounsaturated fats and a small protein boost, aligning with diabetes-in-pregnancy guidelines."
+      },
+      {
+        "meal_id": "B",
+        "meal_name": "Low-Fat Plain Yogurt with Cucumber and Cherry Tomatoes",
+        "meal_description": "A savory yogurt-and-vegetable snack common in Saudi households, offering protein, calcium, probiotics, and minimal impact on blood glucose.",
+        "meal_type": "snack",
+        "components": [
+          {
+            "name": "Low-fat plain yogurt (no added sugar, ~2% fat)",
+            "quantity": "120 g (about 1/2 cup)",
+            "calories": 70.0,
+            "carbs": 6.0,
+            "protein": 6.0,
+            "fat": 2.0,
+            "fiber": 0.0,
+            "sodium": 55.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Fresh cucumber, sliced",
+            "quantity": "60 g (about 1/4 medium cucumber)",
+            "calories": 8.0,
+            "carbs": 2.0,
+            "protein": 0.0,
+            "fat": 0.0,
+            "fiber": 0.0,
+            "sodium": 1.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Cherry tomatoes, halved",
+            "quantity": "50 g (about 4–5 pieces)",
+            "calories": 9.0,
+            "carbs": 2.0,
+            "protein": 0.0,
+            "fat": 0.0,
+            "fiber": 1.0,
+            "sodium": 2.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Extra-virgin olive oil",
+            "quantity": "5 g (about 1 tsp)",
+            "calories": 45.0,
+            "carbs": 0.0,
+            "protein": 0.0,
+            "fat": 5.0,
+            "fiber": 0.0,
+            "sodium": 0.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Dried mint and black pepper (no added salt)",
+            "quantity": "1 g",
+            "calories": 2.0,
+            "carbs": 0.0,
+            "protein": 0.0,
+            "fat": 0.0,
+            "fiber": 0.0,
+            "sodium": 0.0,
+            "gi_category": "low"
+          }
+        ],
+        "nutrition": {
+          "total_calories": 134.0,
+          "total_carbs": 10.0,
+          "total_protein": 6.0,
+          "total_fat": 7.0,
+          "total_fiber": 1.0,
+          "total_sodium": 58.0,
+          "total_saturated_fat": 1.5,
+          "total_added_sugar": 0.0
+        },
+        "explanation": "This snack provides only 10 g carbohydrate, primarily from low-GI yogurt and vegetables, which is appropriate given her already elevated but stable glucose. The yogurt adds high-quality protein and calcium important in pregnancy, while olive oil offers healthy monounsaturated fat. The low sodium and absence of added sugar help maintain cardiovascular and metabolic health in type 2 diabetes during pregnancy."
+      },
+      {
+        "meal_id": "C",
+        "meal_name": "Whole-Wheat Toast with Boiled Egg and Vegetable Sticks",
+        "meal_description": "A balanced, higher-protein snack combining a small portion of whole-grain bread, egg, and raw vegetables to support satiety and stable glucose.",
+        "meal_type": "snack",
+        "components": [
+          {
+            "name": "Whole-wheat bread, thin slice",
+            "quantity": "25 g (about 1 small thin slice)",
+            "calories": 60.0,
+            "carbs": 11.0,
+            "protein": 2.0,
+            "fat": 1.0,
+            "fiber": 2.0,
+            "sodium": 90.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Boiled egg, whole, medium",
+            "quantity": "50 g (1 egg)",
+            "calories": 70.0,
+            "carbs": 0.0,
+            "protein": 6.0,
+            "fat": 5.0,
+            "fiber": 0.0,
+            "sodium": 65.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Fresh carrot sticks",
+            "quantity": "40 g",
+            "calories": 16.0,
+            "carbs": 4.0,
+            "protein": 0.0,
+            "fat": 0.0,
+            "fiber": 1.0,
+            "sodium": 30.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Fresh cucumber sticks",
+            "quantity": "40 g",
+            "calories": 5.0,
+            "carbs": 1.0,
+            "protein": 0.0,
+            "fat": 0.0,
+            "fiber": 0.0,
+            "sodium": 1.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Tomato slices",
+            "quantity": "30 g",
+            "calories": 6.0,
+            "carbs": 1.0,
+            "protein": 0.0,
+            "fat": 0.0,
+            "fiber": 0.0,
+            "sodium": 2.0,
+            "gi_category": "low"
+          },
+          {
+            "name": "Olive oil drizzle on toast and vegetables",
+            "quantity": "3 g (about 3/4 tsp)",
+            "calories": 27.0,
+            "carbs": 0.0,
+            "protein": 0.0,
+            "fat": 3.0,
+            "fiber": 0.0,
+            "sodium": 0.0,
+            "gi_category": "low"
+          }
+        ],
+        "nutrition": {
+          "total_calories": 184.0,
+          "total_carbs": 17.0,
+          "total_protein": 8.0,
+          "total_fat": 9.0,
+          "total_fiber": 3.0,
+          "total_sodium": 188.0,
+          "total_saturated_fat": 3.0,
+          "total_added_sugar": 0.0
+        },
+        "explanation": "The total carbohydrate is moderate at 17 g and largely from whole-wheat bread and vegetables, offering some fiber and a lower glycemic response. The boiled egg adds high-quality protein and fat, which slow carbohydrate absorption and support pregnancy protein needs without adding sugar. This combination is appropriate with her current mildly elevated but stable glucose, helping prevent post-snack spikes while enhancing satiety between meals."
+      }
+    ],
+    "safety": {
+      "status": "safe_candidates",
+      "generation_attempts": 1,
+      "message": null,
+      "hypo": false,
+      "instruction": null,
+      "selected_meal_ids": [
+        "A",
+        "B"
+      ],
+      "final_verdicts": [
+        {
+          "meal_id": "A",
+          "verdict": "pass",
+          "violations": [],
+          "sodium_advisory": null,
+          "fiber_advisory": null,
+          "pregnancy_carb_advisory": "You need at least 175 g carbohydrate per day during pregnancy. This meal provides 16 g carbohydrate."
+        },
+        {
+          "meal_id": "B",
+          "verdict": "pass",
+          "violations": [],
+          "sodium_advisory": null,
+          "fiber_advisory": "You need at least 3.39 g fiber for this meal; this meal provides 1 g.",
+          "pregnancy_carb_advisory": "You need at least 175 g carbohydrate per day during pregnancy. This meal provides 10 g carbohydrate."
+        },
+        {
+          "meal_id": "C",
+          "verdict": "reject",
+          "violations": [
+            {
+              "gate": "limit_sheet",
+              "rule": "satfat",
+              "nutrient": "saturated_fat",
+              "limit": 2.6905,
+              "actual": 3.0,
+              "message": "Saturated fat 3g exceeds target 2.69g"
+            }
+          ],
+          "sodium_advisory": null,
+          "fiber_advisory": "You need at least 3.39 g fiber for this meal; this meal provides 3 g.",
+          "pregnancy_carb_advisory": "You need at least 175 g carbohydrate per day during pregnancy. This meal provides 17 g carbohydrate."
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt_number": 1,
+          "attempt_type": "original",
+          "prompt": "You are a registered dietitian specializing in Type 2 Diabetes nutrition. Your job is to recommend three candidate meals for the requested meal type, taking into account the patient's full clinical profile.\n\n## Patient Data\n- Patient ID: E17\n- Age: 29 years\n- Gender: female\n- Weight: 62.0 kg\n- Height: 165.0 cm\n- BMI: 22.77318640955005\n- Diabetes Duration: 6 years\n- Smoking Years: 0\n- Clinical Conditions: pregnancy\n- Known Allergies: none\n- Requested Meal Type: snack\n\n## Glucose Context\n- Current Glucose: 150.0 mg/dL (elevated_but_not_severe)\n- Predicted Glucose t+30 min: 151.5 mg/dL\n- Predicted Glucose t+60 min: 155.3 mg/dL\n- Predicted Glucose t+90 min: 158.6 mg/dL\n- Glucose Trend: stable\n\n## Decision Priority\nRank your decisions in this order:\n1. Patient safety and Type 2 Diabetes suitability.\n2. Current and predicted glucose status.\n3. Carbohydrate amount and carbohydrate quality.\n4. Fiber, protein, fat quality, sodium, saturated fat, and added sugar.\n5. Other clinical conditions and allergies.\n6. Cultural suitability, only if it does not conflict with the above priorities.\nIf cultural preference conflicts with glucose control or clinical suitability, choose clinical suitability.\n\n## Cultural and Practical Preferences\n- The meal must be halal: no pork and no alcohol.\n- Saudi cultural suitability is preferred only when it does not conflict with diabetes safety, glucose control, carbohydrate moderation, fiber adequacy, sodium control, and overall clinical suitability.\n- Use common, familiar, and easily available foods in Saudi households. Avoid uncommon or less typical foods such as turkey, freekeh, quinoa, kale, or specialty diet products unless the patient explicitly requests them.\n- Prefer practical local options such as chicken, fish, eggs, tuna, lean beef in moderation, low-fat laban or yogurt, cucumber, lettuce, tomato, zucchini, okra, eggplant, cauliflower, broccoli, green beans, lentils, beans, small portions of brown rice, whole wheat bread, or oats.\n- Do not prioritize traditional Saudi dishes if they lead to high carbohydrate load, high glycemic impact, high sodium, or poor suitability for the patient's glucose status.\n- You may adapt familiar Saudi-style meals by reducing refined rice, bread, dates, added fats, and salt, and by increasing non-starchy vegetables, lean protein, and fiber-rich components.\n- Cultural preference is secondary. Clinical safety for Type 2 Diabetes is the highest priority.\n\n## Relevant Clinical Guidelines\n- [ADA — Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026 — Medical Nutrition Therapy: Whole Foods and Dietary Reference Intake] Pregnant individuals with diabetes are recommended to consume whole foods, including fruits, vegetables, legumes, whole grains, lean protein, and healthy fats with n-3 fatty acids, which includes nuts and seeds and fish, which are less likely to promote excessive weight gain. Processed foods, fatty red meat, and sweetened foods and beverages should be limited. The recommended dietary reference intake for all pregnant people is a minimum of 175 g of carbohydrate (∼35% of a 2,000-calorie diet), a minimum of 71 g of protein, and 28 g of fiber. The nutrition plan should emphasize monounsaturated and polyunsaturated fats while limiting saturated fats and avoiding trans fats.\n- [ADA — Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026 — Rec 15.14; 15.15] Nutrition counseling before and during pregnancy should promote an eating pattern including fruits, vegetables, legumes, whole grains, nuts, seeds, fish, and other lean protein, which will provide a balance of macronutrients and healthy n-3 fatty acids. Lifestyle behavior change is an essential component of management of GDM and may suffice as treatment for many individuals. Insulin should be added if needed to achieve glycemic goals. After diagnosis of GDM, treatment starts with medical nutrition therapy, physical activity, and weight management, depending on pregestational weight. Depending on the population, studies suggest that 70–85% of people diagnosed with GDM under Carpenter-Coustan criteria can manage GDM with lifestyle modification alone.\n- [ADA — Nutrition Therapy for Adults With Diabetes or Prediabetes: A Consensus Report — Macronutrients] MACRONUTRIENTS. Consensus recommendations: Evidence suggests that there is not an ideal percentage of calories from carbohydrate, protein, and fat for all people with or at risk for diabetes; therefore, macronutrient distribution should be based on individualized assessment of current eating patterns, preferences, and metabolic goals. When counseling people with diabetes, a key strategy to achieve glycemic targets should include an assessment of current dietary intake followed by individualized guidance on self-monitoring carbohydrate intake to optimize meal timing and food choices and to guide medication and physical activity recommendations. People with diabetes and those at risk for diabetes are encouraged to consume at least the amount of dietary fiber recommended for the general public; increasing fiber intake, preferably through food (vegetables, pulses [beans, peas, and lentils], fruits, and whole intact grains) or through dietary supplement, may help in modestly lowering A1C.\n- [ADA — Nutrition Therapy for Adults With Diabetes or Prediabetes: A Consensus Report — Macronutrients] MACRONUTRIENTS. Evidence suggests that there is not an ideal percentage of calories from carbohydrate, protein, and fat for all people with or at risk for diabetes; therefore, macronutrient distribution should be based on individualized assessment of current eating patterns, preferences, and metabolic goals. When counseling people with diabetes, a key strategy to achieve glycemic targets should include an assessment of current dietary intake followed by individualized guidance on self-monitoring carbohydrate intake to optimize meal timing and food choices and to guide medication and physical activity recommendations. People with diabetes and those at risk for diabetes are encouraged to consume at least the amount of dietary fiber recommended for the general public; increasing fiber intake, preferably through food (vegetables, pulses [beans, peas, and lentils], fruits, and whole intact grains) or through dietary supplement, may help in modestly lowering A1C.\n- [ADA — Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026 — Diabetes in Pregnancy] The prevalence of diabetes in pregnancy has been increasing in the U.S. in parallel with the worldwide epidemic of obesity. Not only is the prevalence of type 1 diabetes and type 2 diabetes increasing in individuals of reproductive age but there is also a dramatic increase in the reported rates of gestational diabetes mellitus (GDM). Diabetes confers significantly greater maternal and fetal risk that is largely related to the degree of hyperglycemia but also is related to chronic complications and comorbidities of diabetes. In general, specific risks of diabetes in pregnancy include spontaneous abortion, fetal anomalies, preeclampsia, fetal demise, macrosomia, neonatal hypoglycemia, neonatal hyperbilirubinemia, and neonatal respiratory distress syndrome. In addition, exposure to hyperglycemia in utero increases the risks of obesity, hypertension, and type 2 diabetes in offspring later in life.\n\n## Output Format Instructions\nReturn a JSON object with exactly this structure:\n{\n  \"meals\": [\n    {\n      \"meal_id\": \"A\",\n      \"meal_name\": \"A short descriptive name for the whole meal\",\n      \"meal_description\": \"One or two sentences summarising the meal and why it suits this patient\",\n      \"meal_type\": \"<same as requested>\",\n      \"components\": [\n        {\n          \"name\": \"...\",\n          \"quantity\": \"150g\",\n          \"calories\": 0,\n          \"carbs\": 0,\n          \"protein\": 0,\n          \"fat\": 0,\n          \"fiber\": 0,\n          \"sodium\": 0,\n          \"gi_category\": \"low\"\n        }\n      ],\n      \"nutrition\": {\n        \"total_calories\": 0,\n        \"total_carbs\": 0,\n        \"total_protein\": 0,\n        \"total_fat\": 0,\n        \"total_fiber\": 0,\n        \"total_sodium\": 0,\n        \"total_saturated_fat\": 0,\n        \"total_added_sugar\": 0\n      },\n      \"explanation\": \"Why this meal — focus on glucose impact and condition suitability.\"\n    },\n    { \"meal_id\": \"B\", \"...\" },\n    { \"meal_id\": \"C\", \"...\" }\n  ]\n}\n\nMake the three meals meaningfully distinct from each other. Return ONLY valid JSON. No prose, no markdown fences.\n\n## Deterministic Safety Constraints\n- Each snack must contain no more than 30 g total carbohydrate.\nThese constraints are mandatory for every candidate.",
+          "raw_llm_output": "{\n  \"meals\": [\n    {\n      \"meal_id\": \"A\",\n      \"meal_name\": \"Apple Slices with Peanut Butter and Almonds\",\n      \"meal_description\": \"A portion-controlled fruit snack with nuts and peanut butter to slow glucose rise, providing fiber and healthy fats suitable for pregnancy with type 2 diabetes.\",\n      \"meal_type\": \"snack\",\n      \"components\": [\n        {\n          \"name\": \"Fresh apple, with peel, sliced\",\n          \"quantity\": \"80 g (about 1/2 small apple)\",\n          \"calories\": 42,\n          \"carbs\": 11,\n          \"protein\": 0,\n          \"fat\": 0,\n          \"fiber\": 2,\n          \"sodium\": 0,\n          \"gi_category\": \"low\"\n        },\n        {\n          \"name\": \"Natural peanut butter (no added sugar or hydrogenated fats)\",\n          \"quantity\": \"15 g (about 1 tbsp)\",\n          \"calories\": 90,\n          \"carbs\": 3,\n          \"protein\": 4,\n          \"fat\": 8,\n          \"fiber\": 1,\n          \"sodium\": 40,\n          \"gi_category\": \"low\"\n        },\n        {\n          \"name\": \"Raw unsalted almonds\",\n          \"quantity\": \"10 g (about 8 whole almonds)\",\n          \"calories\": 58,\n          \"carbs\": 2,\n          \"protein\": 2,\n          \"fat\": 5,\n          \"fiber\": 1,\n          \"sodium\": 0,\n          \"gi_category\": \"low\"\n        }\n      ],\n      \"nutrition\": {\n        \"total_calories\": 190,\n        \"total_carbs\": 16,\n        \"total_protein\": 6,\n        \"total_fat\": 13,\n        \"total_fiber\": 4,\n        \"total_sodium\": 40,\n        \"total_saturated_fat\": 2,\n        \"total_added_sugar\": 0\n      },\n      \"explanation\": \"Carbohydrates are kept moderate (16 g) and paired with fiber, protein, and healthy fats from nuts and peanut butter, which slows absorption and helps avoid glucose spikes on top of an already elevated but stable reading. The apple adds pregnancy-friendly vitamins and fiber without excessive sugar, while nuts provide monounsaturated fats and a small protein boost, aligning with diabetes-in-pregnancy guidelines.\"\n    },\n    {\n      \"meal_id\": \"B\",\n      \"meal_name\": \"Low-Fat Plain Yogurt with Cucumber and Cherry Tomatoes\",\n      \"meal_description\": \"A savory yogurt-and-vegetable snack common in Saudi households, offering protein, calcium, probiotics, and minimal impact on blood glucose.\",\n      \"meal_type\": \"snack\",\n      \"components\": [\n        {\n          \"name\": \"Low-fat plain yogurt (no added sugar, ~2% fat)\",\n          \"quantity\": \"120 g (about 1/2 cup)\",\n          \"calories\": 70,\n          \"carbs\": 6,\n          \"protein\": 6,\n          \"fat\": 2,\n          \"fiber\": 0,\n          \"sodium\": 55,\n          \"gi_category\": \"low\"\n        },\n        {\n          \"name\": \"Fresh cucumber, sliced\",\n          \"quantity\": \"60 g (about 1/4 medium cucumber)\",\n          \"calories\": 8,\n          \"carbs\": 2,\n          \"protein\": 0,\n          \"fat\": 0,\n          \"fiber\": 0,\n          \"sodium\": 1,\n          \"gi_category\": \"low\"\n        },\n        {\n          \"name\": \"Cherry tomatoes, halved\",\n          \"quantity\": \"50 g (about 4–5 pieces)\",\n          \"calories\": 9,\n          \"carbs\": 2,\n          \"protein\": 0,\n          \"fat\": 0,\n          \"fiber\": 1,\n          \"sodium\": 2,\n          \"gi_category\": \"low\"\n        },\n        {\n          \"name\": \"Extra-virgin olive oil\",\n          \"quantity\": \"5 g (about 1 tsp)\",\n          \"calories\": 45,\n          \"carbs\": 0,\n          \"protein\": 0,\n          \"fat\": 5,\n          \"fiber\": 0,\n          \"sodium\": 0,\n          \"gi_category\": \"low\"\n        },\n        {\n          \"name\": \"Dried mint and black pepper (no added salt)\",\n          \"quantity\": \"1 g\",\n          \"calories\": 2,\n          \"carbs\": 0,\n          \"protein\": 0,\n          \"fat\": 0,\n          \"fiber\": 0,\n          \"sodium\": 0,\n          \"gi_category\": \"low\"\n        }\n      ],\n      \"nutrition\": {\n        \"total_calories\": 134,\n        \"total_carbs\": 10,\n        \"total_protein\": 6,\n        \"total_fat\": 7,\n        \"total_fiber\": 1,\n        \"total_sodium\": 58,\n        \"total_saturated_fat\": 1.5,\n        \"total_added_sugar\": 0\n      },\n      \"explanation\": \"This snack provides only 10 g carbohydrate, primarily from low-GI yogurt and vegetables, which is appropriate given her already elevated but stable glucose. The yogurt adds high-quality protein and calcium important in pregnancy, while olive oil offers healthy monounsaturated fat. The low sodium and absence of added sugar help maintain cardiovascular and metabolic health in type 2 diabetes during pregnancy.\"\n    },\n    {\n      \"meal_id\": \"C\",\n      \"meal_name\": \"Whole-Wheat Toast with Boiled Egg and Vegetable Sticks\",\n      \"meal_description\": \"A balanced, higher-protein snack combining a small portion of whole-grain bread, egg, and raw vegetables to support satiety and stable glucose.\",\n      \"meal_type\": \"snack\",\n      \"components\": [\n        {\n          \"name\": \"Whole-wheat bread, thin slice\",\n          \"quantity\": \"25 g (about 1 small thin slice)\",\n          \"calories\": 60,\n          \"carbs\": 11,\n          \"protein\": 2,\n          \"fat\": 1,\n          \"fiber\": 2,\n          \"sodium\": 90,\n          \"gi_category\": \"low\"\n        },\n        {\n          \"name\": \"Boiled egg, whole, medium\",\n          \"quantity\": \"50 g (1 egg)\",\n          \"calories\": 70,\n          \"carbs\": 0,\n          \"protein\": 6,\n          \"fat\": 5,\n          \"fiber\": 0,\n          \"sodium\": 65,\n          \"gi_category\": \"low\"\n        },\n        {\n          \"name\": \"Fresh carrot sticks\",\n          \"quantity\": \"40 g\",\n          \"calories\": 16,\n          \"carbs\": 4,\n          \"protein\": 0,\n          \"fat\": 0,\n          \"fiber\": 1,\n          \"sodium\": 30,\n          \"gi_category\": \"low\"\n        },\n        {\n          \"name\": \"Fresh cucumber sticks\",\n          \"quantity\": \"40 g\",\n          \"calories\": 5,\n          \"carbs\": 1,\n          \"protein\": 0,\n          \"fat\": 0,\n          \"fiber\": 0,\n          \"sodium\": 1,\n          \"gi_category\": \"low\"\n        },\n        {\n          \"name\": \"Tomato slices\",\n          \"quantity\": \"30 g\",\n          \"calories\": 6,\n          \"carbs\": 1,\n          \"protein\": 0,\n          \"fat\": 0,\n          \"fiber\": 0,\n          \"sodium\": 2,\n          \"gi_category\": \"low\"\n        },\n        {\n          \"name\": \"Olive oil drizzle on toast and vegetables\",\n          \"quantity\": \"3 g (about 3/4 tsp)\",\n          \"calories\": 27,\n          \"carbs\": 0,\n          \"protein\": 0,\n          \"fat\": 3,\n          \"fiber\": 0,\n          \"sodium\": 0,\n          \"gi_category\": \"low\"\n        }\n      ],\n      \"nutrition\": {\n        \"total_calories\": 184,\n        \"total_carbs\": 17,\n        \"total_protein\": 8,\n        \"total_fat\": 9,\n        \"total_fiber\": 3,\n        \"total_sodium\": 188,\n        \"total_saturated_fat\": 3,\n        \"total_added_sugar\": 0\n      },\n      \"explanation\": \"The total carbohydrate is moderate at 17 g and largely from whole-wheat bread and vegetables, offering some fiber and a lower glycemic response. The boiled egg adds high-quality protein and fat, which slow carbohydrate absorption and support pregnancy protein needs without adding sugar. This combination is appropriate with her current mildly elevated but stable glucose, helping prevent post-snack spikes while enhancing satiety between meals.\"\n    }\n  ]\n}",
+          "candidates": [
+            {
+              "meal_id": "A",
+              "meal_name": "Apple Slices with Peanut Butter and Almonds",
+              "meal_description": "A portion-controlled fruit snack with nuts and peanut butter to slow glucose rise, providing fiber and healthy fats suitable for pregnancy with type 2 diabetes.",
+              "meal_type": "snack",
+              "components": [
+                {
+                  "name": "Fresh apple, with peel, sliced",
+                  "quantity": "80 g (about 1/2 small apple)",
+                  "calories": 42.0,
+                  "carbs": 11.0,
+                  "protein": 0.0,
+                  "fat": 0.0,
+                  "fiber": 2.0,
+                  "sodium": 0.0,
+                  "gi_category": "low"
+                },
+                {
+                  "name": "Natural peanut butter (no added sugar or hydrogenated fats)",
+                  "quantity": "15 g (about 1 tbsp)",
+                  "calories": 90.0,
+                  "carbs": 3.0,
+                  "protein": 4.0,
+                  "fat": 8.0,
+                  "fiber": 1.0,
+                  "sodium": 40.0,
+                  "gi_category": "low"
+                },
+                {
+                  "name": "Raw unsalted almonds",
+                  "quantity": "10 g (about 8 whole almonds)",
+                  "calories": 58.0,
+                  "carbs": 2.0,
+                  "protein": 2.0,
+                  "fat": 5.0,
+                  "fiber": 1.0,
+                  "sodium": 0.0,
+                  "gi_category": "low"
+                }
+              ],
+              "nutrition": {
+                "total_calories": 190.0,
+                "total_carbs": 16.0,
+                "total_protein": 6.0,
+                "total_fat": 13.0,
+                "total_fiber": 4.0,
+                "total_sodium": 40.0,
+                "total_saturated_fat": 2.0,
+                "total_added_sugar": 0.0
+              },
+              "explanation": "Carbohydrates are kept moderate (16 g) and paired with fiber, protein, and healthy fats from nuts and peanut butter, which slows absorption and helps avoid glucose spikes on top of an already elevated but stable reading. The apple adds pregnancy-friendly vitamins and fiber without excessive sugar, while nuts provide monounsaturated fats and a small protein boost, aligning with diabetes-in-pregnancy guidelines."
+            },
+            {
+              "meal_id": "B",
+              "meal_name": "Low-Fat Plain Yogurt with Cucumber and Cherry Tomatoes",
+              "meal_description": "A savory yogurt-and-vegetable snack common in Saudi households, offering protein, calcium, probiotics, and minimal impact on blood glucose.",
+              "meal_type": "snack",
+              "components": [
+                {
+                  "name": "Low-fat plain yogurt (no added sugar, ~2% fat)",
+                  "quantity": "120 g (about 1/2 cup)",
+                  "calories": 70.0,
+                  "carbs": 6.0,
+                  "protein": 6.0,
+                  "fat": 2.0,
+                  "fiber": 0.0,
+                  "sodium": 55.0,
+                  "gi_category": "low"
+                },
+                {
+                  "name": "Fresh cucumber, sliced",
+                  "quantity": "60 g (about 1/4 medium cucumber)",
+                  "calories": 8.0,
+                  "carbs": 2.0,
+                  "protein": 0.0,
+                  "fat": 0.0,
+                  "fiber": 0.0,
+                  "sodium": 1.0,
+                  "gi_category": "low"
+                },
+                {
+                  "name": "Cherry tomatoes, halved",
+                  "quantity": "50 g (about 4–5 pieces)",
+                  "calories": 9.0,
+                  "carbs": 2.0,
+                  "protein": 0.0,
+                  "fat": 0.0,
+                  "fiber": 1.0,
+                  "sodium": 2.0,
+                  "gi_category": "low"
+                },
+                {
+                  "name": "Extra-virgin olive oil",
+                  "quantity": "5 g (about 1 tsp)",
+                  "calories": 45.0,
+                  "carbs": 0.0,
+                  "protein": 0.0,
+                  "fat": 5.0,
+                  "fiber": 0.0,
+                  "sodium": 0.0,
+                  "gi_category": "low"
+                },
+                {
+                  "name": "Dried mint and black pepper (no added salt)",
+                  "quantity": "1 g",
+                  "calories": 2.0,
+                  "carbs": 0.0,
+                  "protein": 0.0,
+                  "fat": 0.0,
+                  "fiber": 0.0,
+                  "sodium": 0.0,
+                  "gi_category": "low"
+                }
+              ],
+              "nutrition": {
+                "total_calories": 134.0,
+                "total_carbs": 10.0,
+                "total_protein": 6.0,
+                "total_fat": 7.0,
+                "total_fiber": 1.0,
+                "total_sodium": 58.0,
+                "total_saturated_fat": 1.5,
+                "total_added_sugar": 0.0
+              },
+              "explanation": "This snack provides only 10 g carbohydrate, primarily from low-GI yogurt and vegetables, which is appropriate given her already elevated but stable glucose. The yogurt adds high-quality protein and calcium important in pregnancy, while olive oil offers healthy monounsaturated fat. The low sodium and absence of added sugar help maintain cardiovascular and metabolic health in type 2 diabetes during pregnancy."
+            },
+            {
+              "meal_id": "C",
+              "meal_name": "Whole-Wheat Toast with Boiled Egg and Vegetable Sticks",
+              "meal_description": "A balanced, higher-protein snack combining a small portion of whole-grain bread, egg, and raw vegetables to support satiety and stable glucose.",
+              "meal_type": "snack",
+              "components": [
+                {
+                  "name": "Whole-wheat bread, thin slice",
+                  "quantity": "25 g (about 1 small thin slice)",
+                  "calories": 60.0,
+                  "carbs": 11.0,
+                  "protein": 2.0,
+                  "fat": 1.0,
+                  "fiber": 2.0,
+                  "sodium": 90.0,
+                  "gi_category": "low"
+                },
+                {
+                  "name": "Boiled egg, whole, medium",
+                  "quantity": "50 g (1 egg)",
+                  "calories": 70.0,
+                  "carbs": 0.0,
+                  "protein": 6.0,
+                  "fat": 5.0,
+                  "fiber": 0.0,
+                  "sodium": 65.0,
+                  "gi_category": "low"
+                },
+                {
+                  "name": "Fresh carrot sticks",
+                  "quantity": "40 g",
+                  "calories": 16.0,
+                  "carbs": 4.0,
+                  "protein": 0.0,
+                  "fat": 0.0,
+                  "fiber": 1.0,
+                  "sodium": 30.0,
+                  "gi_category": "low"
+                },
+                {
+                  "name": "Fresh cucumber sticks",
+                  "quantity": "40 g",
+                  "calories": 5.0,
+                  "carbs": 1.0,
+                  "protein": 0.0,
+                  "fat": 0.0,
+                  "fiber": 0.0,
+                  "sodium": 1.0,
+                  "gi_category": "low"
+                },
+                {
+                  "name": "Tomato slices",
+                  "quantity": "30 g",
+                  "calories": 6.0,
+                  "carbs": 1.0,
+                  "protein": 0.0,
+                  "fat": 0.0,
+                  "fiber": 0.0,
+                  "sodium": 2.0,
+                  "gi_category": "low"
+                },
+                {
+                  "name": "Olive oil drizzle on toast and vegetables",
+                  "quantity": "3 g (about 3/4 tsp)",
+                  "calories": 27.0,
+                  "carbs": 0.0,
+                  "protein": 0.0,
+                  "fat": 3.0,
+                  "fiber": 0.0,
+                  "sodium": 0.0,
+                  "gi_category": "low"
+                }
+              ],
+              "nutrition": {
+                "total_calories": 184.0,
+                "total_carbs": 17.0,
+                "total_protein": 8.0,
+                "total_fat": 9.0,
+                "total_fiber": 3.0,
+                "total_sodium": 188.0,
+                "total_saturated_fat": 3.0,
+                "total_added_sugar": 0.0
+              },
+              "explanation": "The total carbohydrate is moderate at 17 g and largely from whole-wheat bread and vegetables, offering some fiber and a lower glycemic response. The boiled egg adds high-quality protein and fat, which slow carbohydrate absorption and support pregnancy protein needs without adding sugar. This combination is appropriate with her current mildly elevated but stable glucose, helping prevent post-snack spikes while enhancing satiety between meals."
+            }
+          ],
+          "verdicts": [
+            {
+              "meal_id": "A",
+              "verdict": "pass",
+              "violations": [],
+              "sodium_advisory": null,
+              "fiber_advisory": null,
+              "pregnancy_carb_advisory": "You need at least 175 g carbohydrate per day during pregnancy. This meal provides 16 g carbohydrate."
+            },
+            {
+              "meal_id": "B",
+              "verdict": "pass",
+              "violations": [],
+              "sodium_advisory": null,
+              "fiber_advisory": "You need at least 3.39 g fiber for this meal; this meal provides 1 g.",
+              "pregnancy_carb_advisory": "You need at least 175 g carbohydrate per day during pregnancy. This meal provides 10 g carbohydrate."
+            },
+            {
+              "meal_id": "C",
+              "verdict": "reject",
+              "violations": [
+                {
+                  "gate": "limit_sheet",
+                  "rule": "satfat",
+                  "nutrient": "saturated_fat",
+                  "limit": 2.6905,
+                  "actual": 3.0,
+                  "message": "Saturated fat 3g exceeds target 2.69g"
+                }
+              ],
+              "sodium_advisory": null,
+              "fiber_advisory": "You need at least 3.39 g fiber for this meal; this meal provides 3 g.",
+              "pregnancy_carb_advisory": "You need at least 175 g carbohydrate per day during pregnancy. This meal provides 17 g carbohydrate."
+            }
+          ],
+          "survivor_ids": [
+            "A",
+            "B"
+          ],
+          "hypo": false,
+          "instruction": null,
+          "model": "gpt-5.1",
+          "latency_ms": 22328.0,
+          "tokens": {
+            "prompt": 1848,
+            "completion": 1904,
+            "total": 3752
+          }
+        }
+      ]
+    }
+  },
+  "sklearn_artifact_compatibility_warnings": [],
+  "study_metadata": {
+    "study_id": "safety_layer_analytical_evaluation_v2",
+    "rules_version": "safety-layer-pre-evaluation-v2",
+    "reference_rules_sha256": "be05e761277b08773b124f81f382b354aa48e9a2a23632f78d58efca71fb9f7c",
+    "scenario_manifest_sha256": "30f27bd4d1f46946388238aaea115588172a7e96ca301c58051db8e9e1f03f6f",
+    "production_safety_config_sha256": "755a8118745c5c974b536777989a925ea0b44986ea62b5fb3f86d86e8bd97d05",
+    "production_energy_config": {
+      "method": "mifflin_st_jeor_rmr_times_activity_factor",
+      "activity_factor_selection": "midpoint_of_and_activity_range",
+      "activity_factors": {
+        "sedentary": 1.2,
+        "low_active": 1.5,
+        "active": 1.75,
+        "very_active": 2.2
+      },
+      "activity_factor_ranges": {
+        "sedentary": {
+          "lower": 1.0,
+          "upper_exclusive": 1.4
+        },
+        "low_active": {
+          "lower": 1.4,
+          "upper_exclusive": 1.6
+        },
+        "active": {
+          "lower": 1.6,
+          "upper_exclusive": 1.9
+        },
+        "very_active": {
+          "lower": 1.9,
+          "upper_exclusive": 2.5
+        }
+      },
+      "activity_category_definitions": {
+        "sedentary": "Typical daily living activities only.",
+        "low_active": "Typical daily living activities plus approximately 30-60 minutes of daily moderate activity.",
+        "active": "Typical daily living activities plus at least 60 minutes of daily moderate activity.",
+        "very_active": "Typical daily living activities plus at least 60 minutes of daily moderate activity and additional vigorous or extended moderate activity."
+      },
+      "references": [
+        "Academy of Nutrition and Dietetics Evidence Analysis Library, Adult Weight Management guideline (2022 framework; Mifflin-St Jeor and activity-factor recommendation retained from the 2014 energy-needs recommendation).",
+        "National Academies of Sciences, Engineering, and Medicine. Dietary Reference Intakes for Energy. National Academies Press; 2023. doi:10.17226/26818.",
+        "Mifflin MD, St Jeor ST, Hill LA, Scott BJ, Daugherty SA, Koh YO. A new predictive equation for resting energy expenditure in healthy individuals. Am J Clin Nutr. 1990;51(2):241-247. doi:10.1093/ajcn/51.2.241."
+      ]
+    },
+    "git_commit": "27dac92efa037173c047fdc16eada868bff75fad",
+    "git_exact_tag": "safety-layer-pre-evaluation-v1",
+    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "scikit_learn": {
+      "runtime_version": "1.9.0",
+      "tested_runtime_version": "1.9.0",
+      "matches_tested_runtime": true,
+      "artifact_warning_policy": "capture InconsistentVersionWarning in each raw run; do not mutate artifacts; do not suppress errors"
+    },
+    "iteration": 2,
+    "runs_per_scenario": 3,
+    "max_regenerations": 2
+  }
+}

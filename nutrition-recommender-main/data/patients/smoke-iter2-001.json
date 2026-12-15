@@ -1,0 +1,15 @@
+{
+  "patient_id": "smoke-iter2-001",
+  "age": 58,
+  "gender": "male",
+  "weight": 92.0,
+  "height": 172.0,
+  "diabetes_duration": 8,
+  "smoking_years": 0,
+  "conditions": ["chronic_kidney_disease"],
+  "allergies": [],
+  "cgm_readings": [180, 182, 184, 186, 188, 187, 186, 185, 184, 183,
+                   182, 181, 181, 182, 183, 184, 185, 185, 185, 185],
+  "requested_meal_type": "lunch",
+  "physical_activity_level": "sedentary"
+}

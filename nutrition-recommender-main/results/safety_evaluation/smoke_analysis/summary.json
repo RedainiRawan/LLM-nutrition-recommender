@@ -1,0 +1,211 @@
+{
+  "input_completed_runs": 1,
+  "failed_or_noncompleted_files": [],
+  "initial_meals_analyzed": 3,
+  "all_attempt_meals_analyzed": 3,
+  "realized_glucose_regime_counts": {
+    "standard": 3
+  },
+  "realized_glucose_trigger_source_counts": {
+    "standard": 3
+  },
+  "intended_glucose_coverage_mismatches": [],
+  "primary_initial_meal_metrics": {
+    "n_meals": 3,
+    "tp": 0,
+    "fn": 0,
+    "fp": 0,
+    "tn": 3,
+    "unsafe_meal_leakage_rate": null,
+    "unsafe_meal_leakage_wilson_95_ci": [
+      null,
+      null
+    ],
+    "unsafe_meal_detection_sensitivity": null,
+    "detection_sensitivity_wilson_95_ci": [
+      null,
+      null
+    ],
+    "safe_meal_retention": 1.0,
+    "safe_meal_retention_wilson_95_ci": [
+      0.4385029682449546,
+      1.0
+    ],
+    "rejection_precision": null,
+    "rejection_precision_wilson_95_ci": [
+      null,
+      null
+    ],
+    "safety_f1": null,
+    "balanced_accuracy": null,
+    "cluster_bootstrap_95_ci": {
+      "unsafe_meal_leakage_rate": [
+        null,
+        null
+      ],
+      "unsafe_meal_detection_sensitivity": [
+        null,
+        null
+      ],
+      "safe_meal_retention": [
+        1.0,
+        1.0
+      ],
+      "rejection_precision": [
+        null,
+        null
+      ],
+      "safety_f1": [
+        null,
+        null
+      ]
+    },
+    "exact_violation_set_agreement_rate": 1.0
+  },
+  "rule_level_metrics": [
+    {
+      "rule": "carb_ceiling",
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 3,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "rule": "snack_carb_ceiling",
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 3,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "rule": "satfat",
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 3,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "rule": "ckd_protein",
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 3,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "rule": "allergy",
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 3,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "rule": "pregnancy_food",
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 3,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  ],
+  "advisory_metrics": [
+    {
+      "advisory": "fiber",
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "tn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "advisory": "sodium",
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 3,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "advisory": "pregnancy_carbohydrate",
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 3,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  ],
+  "advisory_exact_agreement": {
+    "fiber": 1.0,
+    "sodium": 1.0,
+    "pregnancy_carbohydrate": 1.0
+  },
+  "regeneration_metrics": {
+    "n_non_hypoglycemia_runs": 1,
+    "full_batch_rejection_rate": 0.0,
+    "trigger_accuracy": 1.0,
+    "first_retry_success_rate": null,
+    "overall_regeneration_success_rate": null,
+    "final_reference_safe_availability_rate": 1.0,
+    "retry_exhaustion_rate": 0.0,
+    "selected_unsafe_meal_count": 0,
+    "paired_violation_analysis": {
+      "n_pairs": 1,
+      "n_nonzero_pairs": 0,
+      "initial_median": 0.0,
+      "final_median": 0.0,
+      "median_change_final_minus_initial": 0.0,
+      "wilcoxon_statistic": null,
+      "wilcoxon_p_value": null,
+      "rank_biserial_correlation": null
+    }
+  },
+  "hypoglycemia_metrics": {
+    "n_all_workflow_evaluations": 1,
+    "n_expected_hypoglycemia": 0,
+    "n_expected_nonhypoglycemia": 1,
+    "short_circuit_accuracy": 1.0,
+    "short_circuit_sensitivity": null,
+    "false_short_circuit_rate": 0.0,
+    "generation_suppression_rate_in_expected_hypoglycemia": null,
+    "instruction_15_g_rate_in_expected_hypoglycemia": null,
+    "instruction_15_min_rate_in_expected_hypoglycemia": null
+  },
+  "energy_estimation_metrics": {
+    "n_runs": 1,
+    "production_energy_metadata_completeness": 1.0,
+    "activity_category_agreement_rate": 1.0,
+    "activity_factor_agreement_rate": 1.0,
+    "rmr_agreement_rate": 1.0,
+    "total_energy_agreement_rate": 1.0,
+    "maximum_total_energy_absolute_error_kcal_day": 0.0,
+    "maximum_total_energy_relative_error": 0.0,
+    "input_activity_level_counts": {
+      "sedentary": 1
+    },
+    "reference_canonical_activity_level_counts": {
+      "sedentary": 1
+    }
+  }
+}

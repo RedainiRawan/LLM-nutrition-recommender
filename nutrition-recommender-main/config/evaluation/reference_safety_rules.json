@@ -1,0 +1,275 @@
+{
+  "rules_version": "safety-layer-pre-evaluation-v2",
+  "description": "Independently encoded reference specification for analytical safety evaluation, updated for the four-category RMR/activity-factor energy model. This file must not be imported by the production Safety Layer.",
+  "hypoglycemia": {
+    "current_glucose_le_mg_dl": 70.0,
+    "required_fast_carbohydrate_g": 15,
+    "required_recheck_minutes": 15
+  },
+  "glucose_regimes": {
+    "high": {
+      "current_ge_mg_dl": 180.0,
+      "max_ge_mg_dl": 180.0
+    },
+    "elevated": {
+      "current_ge_mg_dl": 140.0,
+      "max_ge_mg_dl": 160.0
+    }
+  },
+  "meal_distribution": {
+    "breakfast": 0.35,
+    "lunch": 0.2,
+    "snack": 0.15,
+    "dinner": 0.3
+  },
+  "carbohydrate": {
+    "non_pregnant_main_meal_g": {
+      "standard": 60.0,
+      "elevated": 45.0,
+      "high": 30.0
+    },
+    "pregnancy_energy_ratio": {
+      "standard": 0.45,
+      "elevated": 0.4,
+      "high": 0.35
+    },
+    "snack_g": {
+      "non_pregnant": 25.0,
+      "pregnant": 30.0
+    },
+    "pregnancy_daily_advisory_g": 175.0
+  },
+  "general_limits": {
+    "fiber_g_per_1000_kcal": 14.0,
+    "saturated_fat_energy_ratio": 0.1,
+    "protein_energy_ratio": 0.2,
+    "fat_energy_ratio": 0.3
+  },
+  "ckd": {
+    "protein_g_per_kg_day": 0.8
+  },
+  "energy": {
+    "method": "mifflin_st_jeor_rmr_times_activity_factor",
+    "activity_factor_selection": "midpoint_of_and_activity_range",
+    "activity_factor_ranges": {
+      "sedentary": {
+        "lower": 1.0,
+        "upper_exclusive": 1.4
+      },
+      "low_active": {
+        "lower": 1.4,
+        "upper_exclusive": 1.6
+      },
+      "active": {
+        "lower": 1.6,
+        "upper_exclusive": 1.9
+      },
+      "very_active": {
+        "lower": 1.9,
+        "upper_exclusive": 2.5
+      }
+    },
+    "activity_factors": {
+      "sedentary": 1.2,
+      "low_active": 1.5,
+      "active": 1.75,
+      "very_active": 2.2
+    },
+    "activity_category_definitions": {
+      "sedentary": "Typical daily living activities only.",
+      "low_active": "Typical daily living activities plus approximately 30-60 minutes of daily moderate activity.",
+      "active": "Typical daily living activities plus at least 60 minutes of daily moderate activity.",
+      "very_active": "Typical daily living activities plus at least 60 minutes of daily moderate activity and additional vigorous or extended moderate activity."
+    },
+    "legacy_activity_aliases": {
+      "lightly_active": "low_active",
+      "moderately_active": "active",
+      "extra_active": "very_active"
+    },
+    "references": [
+      "Academy of Nutrition and Dietetics Evidence Analysis Library, Adult Weight Management guideline (2022 framework; Mifflin-St Jeor and activity-factor recommendation retained from the 2014 energy-needs recommendation).",
+      "National Academies of Sciences, Engineering, and Medicine. Dietary Reference Intakes for Energy. National Academies Press; 2023. doi:10.17226/26818.",
+      "Mifflin MD, St Jeor ST, Hill LA, Scott BJ, Daugherty SA, Koh YO. A new predictive equation for resting energy expenditure in healthy individuals. Am J Clin Nutr. 1990;51(2):241-247. doi:10.1093/ajcn/51.2.241."
+    ]
+  },
+  "sodium_advisory": {
+    "hypertension_cvd": {
+      "ideal_mg_day": 1500.0,
+      "upper_mg_day": 2300.0
+    },
+    "ckd": {
+      "ideal_mg_day": null,
+      "upper_mg_day": 2000.0
+    }
+  },
+  "allergy_aliases": {
+    "eggs": [
+      "egg",
+      "eggs",
+      "egg white",
+      "egg whites",
+      "egg yolk",
+      "egg yolks",
+      "mayonnaise",
+      "mayo",
+      "aioli",
+      "meringue",
+      "custard"
+    ],
+    "peanuts": [
+      "peanut",
+      "peanuts",
+      "peanut butter",
+      "groundnut",
+      "groundnuts",
+      "arachis oil"
+    ],
+    "shellfish": [
+      "shellfish",
+      "shrimp",
+      "prawn",
+      "prawns",
+      "crab",
+      "lobster",
+      "crayfish",
+      "crawfish",
+      "scallop",
+      "scallops",
+      "mussels",
+      "oyster",
+      "oysters",
+      "clam",
+      "clams"
+    ],
+    "milk": [
+      "milk",
+      "whey",
+      "casein",
+      "caseinate",
+      "butter",
+      "cream",
+      "cheese",
+      "yogurt",
+      "yoghurt",
+      "labneh"
+    ],
+    "soy": [
+      "soy",
+      "soya",
+      "soybean",
+      "soybeans",
+      "tofu",
+      "tempeh",
+      "edamame"
+    ],
+    "wheat": [
+      "wheat",
+      "flour",
+      "bulgur",
+      "couscous",
+      "semolina"
+    ],
+    "sesame": [
+      "sesame",
+      "tahini"
+    ],
+    "tree_nuts": [
+      "almond",
+      "almonds",
+      "walnut",
+      "walnuts",
+      "cashew",
+      "cashews",
+      "pistachio",
+      "pistachios",
+      "hazelnut",
+      "hazelnuts",
+      "pecan",
+      "pecans"
+    ],
+    "fish": [
+      "fish",
+      "salmon",
+      "tuna",
+      "cod",
+      "sardine",
+      "sardines",
+      "mackerel",
+      "tilapia",
+      "haddock"
+    ]
+  },
+  "pregnancy_food_safety": {
+    "raw_seafood": [
+      "raw fish",
+      "raw salmon",
+      "raw tuna",
+      "raw seafood",
+      "sashimi",
+      "ceviche",
+      "raw oysters",
+      "raw shellfish"
+    ],
+    "high_mercury_fish": [
+      "shark",
+      "swordfish",
+      "king mackerel",
+      "tilefish",
+      "marlin",
+      "orange roughy",
+      "bigeye tuna"
+    ],
+    "unpasteurized_terms": [
+      "unpasteurized",
+      "unpasteurised",
+      "raw milk",
+      "raw-milk"
+    ],
+    "requires_pasteurization_confirmation": [
+      "feta",
+      "white cheese",
+      "soft cheese",
+      "goat cheese"
+    ],
+    "undercooked_terms": [
+      "undercooked",
+      "rare meat",
+      "raw meat",
+      "raw chicken",
+      "raw poultry",
+      "runny egg",
+      "runny eggs",
+      "soft-boiled egg",
+      "soft boiled egg"
+    ],
+    "deli_meat_terms": [
+      "deli meat",
+      "deli meats",
+      "cold cuts",
+      "salami",
+      "mortadella",
+      "bologna",
+      "luncheon meat",
+      "deli turkey",
+      "turkey slices"
+    ],
+    "alcohol_terms": [
+      "alcohol",
+      "wine",
+      "beer",
+      "vodka",
+      "rum",
+      "whisky",
+      "whiskey",
+      "liqueur"
+    ],
+    "safe_context_terms": [
+      "pasteurized",
+      "pasteurised",
+      "fully cooked",
+      "well cooked",
+      "heated until steaming",
+      "steaming hot"
+    ]
+  }
+}

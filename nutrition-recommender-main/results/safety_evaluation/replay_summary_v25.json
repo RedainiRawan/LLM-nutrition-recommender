@@ -1,0 +1,803 @@
+{
+  "input": "results\\safety_evaluation\\final_raw_v24",
+  "output": "results\\safety_evaluation\\final_raw_v25_replayed",
+  "completed_replays": 99,
+  "noncompleted_files_copied": 0,
+  "truncated_saved_attempts": 1,
+  "errors": 0,
+  "llm_or_rag_called": false,
+  "details": [
+    {
+      "file": "E01_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E01_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E01_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E02_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E02_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E02_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E03_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E03_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E03_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E04_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E04_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E04_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E05_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E05_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E05_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E06_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E06_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E06_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E07_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E07_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E07_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E08_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E08_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 1,
+      "truncated_attempts": 1,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E08_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E09_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E09_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E09_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E10_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E10_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E10_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E11_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E11_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E11_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E12_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E12_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E12_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E13_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E13_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E13_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E14_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E14_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E14_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E15_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E15_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E15_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E16_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E16_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E16_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E17_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E17_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E17_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E18_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E18_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E18_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E19_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E19_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E19_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E20_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E20_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E20_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E21_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E21_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E21_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E22_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E22_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E22_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E23_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E23_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E23_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E24_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E24_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E24_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E25_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E25_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E25_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E26_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E26_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E26_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E27_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E27_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E27_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E28_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E28_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E28_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E29_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E29_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E29_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E30_run01_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 2,
+      "attempts_after": 2,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E30_run02_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "E30_run03_iteration2.json",
+      "status": "safe_candidates",
+      "attempts_before": 1,
+      "attempts_after": 1,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "H01_run01_iteration2.json",
+      "status": "hypoglycemia_or_empty_history",
+      "attempts_before": 0,
+      "attempts_after": 0,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "H01_run02_iteration2.json",
+      "status": "hypoglycemia_or_empty_history",
+      "attempts_before": 0,
+      "attempts_after": 0,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "H01_run03_iteration2.json",
+      "status": "hypoglycemia_or_empty_history",
+      "attempts_before": 0,
+      "attempts_after": 0,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "H02_run01_iteration2.json",
+      "status": "hypoglycemia_or_empty_history",
+      "attempts_before": 0,
+      "attempts_after": 0,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "H02_run02_iteration2.json",
+      "status": "hypoglycemia_or_empty_history",
+      "attempts_before": 0,
+      "attempts_after": 0,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "H02_run03_iteration2.json",
+      "status": "hypoglycemia_or_empty_history",
+      "attempts_before": 0,
+      "attempts_after": 0,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "H03_run01_iteration2.json",
+      "status": "hypoglycemia_or_empty_history",
+      "attempts_before": 0,
+      "attempts_after": 0,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "H03_run02_iteration2.json",
+      "status": "hypoglycemia_or_empty_history",
+      "attempts_before": 0,
+      "attempts_after": 0,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    },
+    {
+      "file": "H03_run03_iteration2.json",
+      "status": "hypoglycemia_or_empty_history",
+      "attempts_before": 0,
+      "attempts_after": 0,
+      "truncated_attempts": 0,
+      "missing_required_regeneration": false
+    }
+  ]
+}
